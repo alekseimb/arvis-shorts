@@ -247,7 +247,7 @@
    "publico": "28/11/2026 01:49 (API: public)"
   },
   "SH-039": {
-   "fase": "9. Programado",
+   "fase": "10. Publicado",
    "fila": 40,
    "tema": "T-004",
    "numero": 14,
@@ -471,12 +471,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "28/11/2026 08:48",
-   "modos": "A",
-   "resultado": "OK",
-   "resumen": "08:47: supervisión sin vencidos ni colgados; sin temas de Aleksei ni Shorts aprobados; temas T-002/T-003/PRUEBA-5.0 → Publicada"
-  },
-  {
    "fecha": "28/11/2026 09:01",
    "modos": "C (chat)",
    "resultado": "Aviso",
@@ -523,6 +517,12 @@
    "modos": "A",
    "resultado": "OK",
    "resumen": "08:47: supervisión sin vencidos ni colgados; SH-039 programado 30/11 12:00; sin temas de Aleksei"
+  },
+  {
+   "fecha": "30/11/2026 14:50",
+   "modos": "A",
+   "resultado": "OK",
+   "resumen": "14:47: supervisión; SH-039 confirmado público por la API (Publicado); sin temas de Aleksei"
   }
  ],
  "errores": [
@@ -559,7 +559,7 @@
  ],
  "pendiente": [
   "ARVIS 5.0 (26/11): la tarea ya no elige temas. Producción solo de temas de Aleksei («ARVIS, nuevo Short» en el chat).",
-  "28/11: SH-039 aprobado por Aleksei, programado 30/11/2026 12:00 (comprobar público en la ejecución posterior). Sin temas de Aleksei en cola.",
+  "30/11 14:47: SH-039 confirmado público por la API (Publicado). Sin temas de Aleksei en cola.",
   "Revisar con Aleksei quitar de la tarea los conectores que no usa (higgs, videoslash, Figma, Netlify, Notion, Gmail, Calendar, Windsor, Docs, Canva)"
  ],
  "reglas": {
@@ -711,7 +711,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "30/11/2026 08:48",
+ "actualizado": "30/11/2026 14:50",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
