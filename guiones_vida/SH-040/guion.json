@@ -1,0 +1,1256 @@
+{
+ "voice": "sharvard_f_animada",
+ "categoryId": "26",
+ "id": "SH-040",
+ "numero": 15,
+ "tema": "T-005",
+ "categoria": "cotidiano",
+ "enfoque": "antes y después (2023 → 2026, partido a partido, del 1.º al último)",
+ "gancho_tecnica": "pregunta directa sin desvelar el ganador",
+ "variante": 0,
+ "duracion_objetivo": [
+  45,
+  60
+ ],
+ "musica": {
+  "semilla": 0,
+  "nivel_db": -19
+ },
+ "title": "¿Quién ha ganado las elecciones del 29N? Escaños de cada partido, quién sube y quién baja",
+ "description": "Resultados de las elecciones generales del 29 de noviembre de 2026 al Congreso (350 escaños; mayoría absoluta: 176). Escrutinio provisional del Ministerio del Interior al 99,99 %, según El Español y Público (consultados el 30/11/2026).\n\nEscaños 2026 (2023) · % de voto 2026:\n• PP: 134 (137) · 32,94 % — incluye los 2 de UPN-PP en Navarra; en 2023 UPN sacó 1 escaño aparte\n• PSOE: 116 (121) · 28,87 %\n• Vox: 52 (33) · 16,10 %\n• Frente Amplio y Compromís: 13 (Sumar logró 31 en 2023). El Español da 13 al Frente Amplio; Público, 10 al Frente Amplio y 3 a Compromís\n• ERC: 11 (7) · 3,00 %\n• EH Bildu: 7 (6) · 1,81 %\n• Junts: 5 (7) · 1,51 %\n• Adelante Andalucía: 4 (entra) · 1,91 %\n• BNG: 3 (1) · 1,01 %\n• PNV: 3 (5) · 0,90 %\n• Coalición Canaria: 2 (1) · 0,45 %\nParticipación: 79,52 % (66,59 % en 2023).\n\nSumas (solo aritmética): PP + Vox = 186 · PP + PSOE = 250 · PSOE con todos los demás (sin PP ni Vox) = 164.\nFuentes: El Español (escrutinio provisional del Ministerio del Interior), Público y La Moncloa (convocatoria). Los resultados oficiales definitivos los proclama la Junta Electoral.",
+ "hashtags": [
+  "#Shorts",
+  "#elecciones",
+  "#29N",
+  "#EleccionesGenerales",
+  "#España"
+ ],
+ "tags": [
+  "elecciones generales 2026",
+  "resultados elecciones 29N",
+  "quién ha ganado las elecciones",
+  "escaños",
+  "Congreso de los Diputados",
+  "PP",
+  "PSOE",
+  "Vox",
+  "participación",
+  "mayoría absoluta"
+ ],
+ "sources": [
+  "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/051026-sanchez-convocatoria-elecciones.aspx",
+  "https://www.elespanol.com/elecciones/generales/",
+  "https://www.publico.es/resultados-elecciones/generales",
+  "https://www.publico.es/resultados-elecciones/generales/2023/"
+ ],
+ "hechos": [
+  {
+   "dato": "El PP gana las elecciones (primera fuerza)",
+   "cita": "El PP ha ganado las elecciones generales del 29 de noviembre de 2026.",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Escrutinio provisional al 99,99 % (Aleksei: ya al 100 %); en la narración: «recuento provisional»",
+   "cita": "Escrutado 99,99%",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Mayoría absoluta: 176 de 350; ningún partido llega solo (el que más, el PP, 134); PP + Vox = 186. Cálculo ARVIS con la tabla de Público: total 350 escaños; PP + PSOE = 134 + 116 = 250; PSOE con todos los demás salvo PP y Vox = 116 + 10 + 3 + 11 + 7 + 5 + 4 + 3 + 3 + 2 = 164 (no llega a 176)",
+   "cita": "PP y Vox suman 186 diputados, diez por encima de los 176 de la mayoría absoluta.",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PP 2026: 134 escaños, 32,94 % (en la narración: casi el 33 %)",
+   "cita": "| PP | 134 | 3 | 9.322.091 | 32,94 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Los 134 del PP incluyen 2 de UPN-PP en Navarra",
+   "cita": "PP: 134 (incluye los 2 de UPN-PP en Navarra)",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PP 2023: 137 escaños (UPN, 1 aparte)",
+   "cita": "| PP | 137 | 48 | 8.160.837 | 33,05 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PSOE 2026: 116 escaños, 28,87 % (en la narración: casi el 29 %); 5 menos que en 2023",
+   "cita": "| PSOE | 116 | 5 | 8.168.941 | 28,87 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PSOE 2023: 121 escaños",
+   "cita": "| PSOE | 121 | 1 | 7.821.718 | 31,68 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Vox 2026: 52 escaños, 16,10 %; 19 más que en 2023",
+   "cita": "| Vox | 52 | 19 | 4.555.225 | 16,10 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Vox 2023: 33 escaños",
+   "cita": "| VOX | 33 | 19 | 3.057.000 | 12,38 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Vox es el partido que más sube (titular de la página de resultados)",
+   "cita": "Vox es el partido que más sube y podrá formar Gobierno junto al PP",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Frente Amplio 13 según El Español (frente a 31 de Sumar en 2023); Público: FA 10 + Compromís 3 = 13. En la narración: «Frente Amplio y Compromís suman 13»",
+   "cita": "Frente Amplio, la plataforma que encabeza Ada Colau, obtiene 13, frente a los 31 que logró Sumar en las anteriores generales.",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Frente Amplio 2026 en Público: 10",
+   "cita": "| FA | 10 | 0 | 1.434.767 | 5,07 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Compromís 2026 en Público: 3",
+   "cita": "| Compromís | 3 | 0 | 395.727 | 1,39 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "ERC 2026: 11 (+4)",
+   "cita": "| ERC | 11 | 4 | 849.520 | 3,00 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "ERC 2023: 7",
+   "cita": "| ERC | 7 | 0 | 466.020 | 1,88 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "EH Bildu 2026: 7 (+1)",
+   "cita": "| EH Bildu | 7 | 1 | 514.281 | 1,81 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "EH Bildu 2023: 6",
+   "cita": "| EH Bildu | 6 | 1 | 335.129 | 1,35 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "BNG 2026: 3 (+2)",
+   "cita": "| BNG | 3 | 2 | 287.072 | 1,01 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "BNG 2023: 1",
+   "cita": "| BNG | 1 | 0 | 153.995 | 0,62 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Coalición Canaria 2026: 2 (+1, cálculo ARVIS: 2 − 1)",
+   "cita": "| CCa | 2 | 0 | 129.066 | 0,45 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Coalición Canaria 2023: 1",
+   "cita": "| CCa | 1 | 0 | 116.363 | 0,47 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Junts 2026: 5 (-2, cálculo ARVIS: 5 − 7)",
+   "cita": "| JxCat | 5 | 0 | 428.895 | 1,51 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Junts 2023: 7",
+   "cita": "| JxCAT - JUNTS | 7 | 1 | 395.429 | 1,60 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PNV 2026: 3 (-2)",
+   "cita": "| PNV | 3 | 2 | 257.067 | 0,90 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "PNV 2023: 5",
+   "cita": "| EAJ-PNV | 5 | 1 | 277.289 | 1,12 |",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Adelante Andalucía entra en el Congreso con 4",
+   "cita": "Adelante Andalucía entra en el Congreso con 4 diputados",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Participación 2026: 79,52 % (en la narración: casi el 80 %)",
+   "cita": "Participación 79,52%",
+   "url": "https://www.publico.es/resultados-elecciones/generales",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Participación 2023: 66,59 %",
+   "cita": "Participación 66,59%",
+   "url": "https://www.publico.es/resultados-elecciones/generales/2023/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "La participación sube casi 13 puntos (79,52 − 66,59 = 12,93; en la narración: unos 13)",
+   "cita": "casi 13 puntos más que en 2023",
+   "url": "https://www.elespanol.com/elecciones/generales/",
+   "leido": "30/11/2026"
+  },
+  {
+   "dato": "Elecciones generales el 29 de noviembre de 2026 (29N)",
+   "cita": "Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre",
+   "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/051026-sanchez-convocatoria-elecciones.aspx",
+   "leido": "28/11/2026"
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "say": "¿Quién ha ganado las elecciones del 29 de noviembre?",
+   "fondo": "estudio",
+   "variante_fondo": 0,
+   "camara": "empuje",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "titulo": "¿QUIÉN GANÓ\nEL 29N?",
+   "resaltar": [
+    "GANÓ"
+   ],
+   "titulo_en": -0.12,
+   "titulo_y": 0.125,
+   "golpes": [
+    "ganado"
+   ],
+   "elementos": [
+    {
+     "activo": "bandera",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.44,
+     "en": -0.14,
+     "entrada": "pop",
+     "anim": "balancear",
+     "estado": {
+      "pais": "es"
+     }
+    },
+    {
+     "activo": "Ballot box with ballot",
+     "x": 0.16,
+     "y": 0.37,
+     "tam": 0.15,
+     "en": "ganado",
+     "entrada": "pop",
+     "anim": "vibrar"
+    },
+    {
+     "activo": "Classical building",
+     "x": 0.84,
+     "y": 0.37,
+     "tam": 0.15,
+     "en": "elecciones",
+     "entrada": "pop",
+     "anim": "flotar"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "ganado"
+    ],
+    [
+     "tic",
+     "elecciones"
+    ]
+   ]
+  },
+  {
+   "beat": "problema",
+   "say": "¡Ojo! Nadie llega solo a la mayoría absoluta: 176 de 350.",
+   "fondo": "salon",
+   "variante_fondo": 1,
+   "camara": "alejar",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "RECUENTO PROVISIONAL",
+   "titulo": "MAYORÍA\nABSOLUTA",
+   "resaltar": [
+    "ABSOLUTA"
+   ],
+   "golpes": [
+    "Nadie",
+    "176"
+   ],
+   "elementos": [
+    {
+     "activo": "Classical building",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "latir"
+    },
+    {
+     "activo": "Ballot box with ballot",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "Nadie",
+     "entrada": "izq",
+     "anim": "flotar"
+    },
+    {
+     "tipo": "texto",
+     "texto": "NADIE LLEGA SOLO",
+     "px": 66,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "Nadie",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche",
+     "sale_en": "176"
+    },
+    {
+     "decimales": 0,
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 176,
+     "miles": true,
+     "formato": "{v} DE 350 ESCAÑOS",
+     "px": 96,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "176",
+     "dur": 0.9,
+     "color": "aviso"
+    },
+    {
+     "activo": "Balance scale",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "absoluta",
+     "entrada": "pop",
+     "anim": "balancear"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "Nadie"
+    ],
+    [
+     "tic",
+     "176"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 1,
+   "say": "Primero, el PP: 134 escaños, casi el 33 %. En 2023 tuvo 137.",
+   "fondo": "estudio",
+   "variante_fondo": 1,
+   "camara": "izq",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "1.º · PP",
+   "titulo": "PRIMERO:\nEL PP",
+   "resaltar": [
+    "PP"
+   ],
+   "golpes": [
+    "134",
+    "2023"
+   ],
+   "elementos": [
+    {
+     "activo": "1st place medal",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "izq",
+     "anim": "balancear"
+    },
+    {
+     "activo": "Ballot box with ballot",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "33",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "activo": "Chart decreasing",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "2023",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "decimales": 0,
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 134,
+     "miles": true,
+     "formato": "{v} ESCAÑOS",
+     "px": 120,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "134",
+     "dur": 0.9,
+     "color": "cian",
+     "sale_en": "33"
+    },
+    {
+     "tipo": "texto",
+     "texto": "134 ESCAÑOS · 32,94 %",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "33",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche",
+     "sale_en": "2023"
+    },
+    {
+     "tipo": "texto",
+     "texto": "2023: 137 · 2026: 134",
+     "px": 62,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "2023",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche"
+    },
+    {
+     "tipo": "texto",
+     "texto": "LOS 134 INCLUYEN 2 DE UPN-PP",
+     "px": 42,
+     "x": 0.5,
+     "y": 0.625,
+     "en": "2023",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "gris",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "134"
+    ],
+    [
+     "pop",
+     "33"
+    ],
+    [
+     "pop",
+     "2023"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 2,
+   "say": "Segundo, el PSOE: 116, casi el 29 %. Son 5 menos que en 2023.",
+   "fondo": "salon",
+   "variante_fondo": 2,
+   "camara": "der",
+   "transicion": "subir",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "2.º · PSOE",
+   "titulo": "SEGUNDO:\nEL PSOE",
+   "resaltar": [
+    "PSOE"
+   ],
+   "golpes": [
+    "116",
+    "menos"
+   ],
+   "elementos": [
+    {
+     "activo": "2nd place medal",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "der",
+     "anim": "balancear"
+    },
+    {
+     "activo": "Busts in silhouette",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "29",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "activo": "Chart decreasing",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "menos",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "decimales": 0,
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 116,
+     "miles": true,
+     "formato": "{v} ESCAÑOS",
+     "px": 120,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "116",
+     "dur": 0.9,
+     "color": "rojo",
+     "sale_en": "29"
+    },
+    {
+     "tipo": "texto",
+     "texto": "116 ESCAÑOS · 28,87 %",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "29",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "rojo",
+     "color": "blanco",
+     "sale_en": "menos"
+    },
+    {
+     "tipo": "texto",
+     "texto": "2023: 121 · 2026: 116",
+     "px": 62,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "menos",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "116"
+    ],
+    [
+     "pop",
+     "29"
+    ],
+    [
+     "pop",
+     "menos"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 3,
+   "say": "Tercero, Vox: de 33 a 52. ¡Es el que más sube!",
+   "fondo": "estudio",
+   "variante_fondo": 2,
+   "camara": "empuje",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "3.º · VOX",
+   "titulo": "TERCERO:\nVOX",
+   "resaltar": [
+    "VOX"
+   ],
+   "golpes": [
+    "52",
+    "sube"
+   ],
+   "elementos": [
+    {
+     "activo": "3rd place medal",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "subir",
+     "anim": "balancear"
+    },
+    {
+     "activo": "Chart increasing",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "sube",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "activo": "Ballot box with ballot",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "33",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "decimales": 0,
+     "tipo": "contador",
+     "desde": 33,
+     "hasta": 52,
+     "miles": true,
+     "formato": "{v} ESCAÑOS",
+     "px": 120,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "33",
+     "dur": 1.2,
+     "color": "verde",
+     "sale_en": "sube"
+    },
+    {
+     "tipo": "texto",
+     "texto": "2023: 33 · 2026: 52 (+19)",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "sube",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche"
+    },
+    {
+     "tipo": "texto",
+     "texto": "16,10 % DE LOS VOTOS",
+     "px": 48,
+     "x": 0.5,
+     "y": 0.625,
+     "en": "sube",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "verde",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "33"
+    ],
+    [
+     "pop",
+     "sube"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 4,
+   "say": "Frente Amplio y Compromís: 13. Sumar tuvo 31 en 2023.",
+   "fondo": "salon",
+   "variante_fondo": 0,
+   "camara": "bajar",
+   "transicion": "destello",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "FRENTE AMPLIO",
+   "titulo": "FRENTE AMPLIO\nY COMPROMÍS",
+   "resaltar": [
+    "COMPROMÍS"
+   ],
+   "golpes": [
+    "13",
+    "31"
+   ],
+   "elementos": [
+    {
+     "activo": "Busts in silhouette",
+     "x": 0.5,
+     "y": 0.44,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "zoom",
+     "anim": "respirar"
+    },
+    {
+     "activo": "Chart decreasing",
+     "x": 0.84,
+     "y": 0.335,
+     "tam": 0.13,
+     "en": "31",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "decimales": 0,
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 13,
+     "miles": true,
+     "formato": "{v} ESCAÑOS",
+     "px": 120,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "13",
+     "dur": 0.9,
+     "color": "aviso",
+     "sale_en": "Sumar"
+    },
+    {
+     "tipo": "texto",
+     "texto": "2023 (SUMAR): 31 · 2026: 13",
+     "px": 56,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "Sumar",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "13"
+    ],
+    [
+     "pop",
+     "Sumar"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 5,
+   "say": "Suben ERC, EH Bildu, el BNG y Coalición Canaria.",
+   "fondo": "estudio",
+   "variante_fondo": 0,
+   "camara": "izq",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "SUBEN",
+   "titulo": "LOS QUE\nSUBEN",
+   "resaltar": [
+    "SUBEN"
+   ],
+   "golpes": [
+    "ERC",
+    "Canaria"
+   ],
+   "elementos": [
+    {
+     "activo": "Chart increasing",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "latir"
+    },
+    {
+     "tipo": "texto",
+     "texto": "ERC 11 (+4)",
+     "px": 52,
+     "x": 0.28,
+     "y": 0.57,
+     "en": "ERC",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    },
+    {
+     "tipo": "texto",
+     "texto": "BILDU 7 (+1)",
+     "px": 52,
+     "x": 0.72,
+     "y": 0.57,
+     "en": "Bildu",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    },
+    {
+     "tipo": "texto",
+     "texto": "BNG 3 (+2)",
+     "px": 52,
+     "x": 0.28,
+     "y": 0.63,
+     "en": "BNG",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    },
+    {
+     "tipo": "texto",
+     "texto": "CC 2 (+1)",
+     "px": 52,
+     "x": 0.72,
+     "y": 0.63,
+     "en": "Canaria",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "ERC"
+    ],
+    [
+     "pop",
+     "Bildu"
+    ],
+    [
+     "pop",
+     "BNG"
+    ],
+    [
+     "pop",
+     "Canaria"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "tutorial",
+   "paso": 6,
+   "say": "Bajan Junts y el PNV. ¡Y Adelante Andalucía entra en el Congreso con 4!",
+   "fondo": "salon",
+   "variante_fondo": 1,
+   "camara": "der",
+   "transicion": "subir",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "BAJAN Y ENTRA",
+   "titulo": "BAJAN\nY ENTRA",
+   "resaltar": [
+    "ENTRA"
+   ],
+   "golpes": [
+    "Adelante"
+   ],
+   "elementos": [
+    {
+     "activo": "Chart decreasing",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "latir",
+     "sale_en": "Adelante"
+    },
+    {
+     "tipo": "texto",
+     "texto": "JUNTS 5 (-2)",
+     "px": 52,
+     "x": 0.28,
+     "y": 0.57,
+     "en": "Junts",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "rojo",
+     "color": "blanco"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PNV 3 (-2)",
+     "px": 52,
+     "x": 0.72,
+     "y": 0.57,
+     "en": "PNV",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "rojo",
+     "color": "blanco"
+    },
+    {
+     "activo": "New button",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.42,
+     "en": "Adelante",
+     "entrada": "zoom",
+     "anim": "latir"
+    },
+    {
+     "tipo": "texto",
+     "texto": "ADELANTE ANDALUCÍA: 4 (ENTRA)",
+     "px": 50,
+     "x": 0.5,
+     "y": 0.63,
+     "en": "Adelante",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "Junts"
+    ],
+    [
+     "pop",
+     "PNV"
+    ],
+    [
+     "ding",
+     "Adelante"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "resultado",
+   "say": "¿Y la participación? ¡Casi el 80 %, unos 13 puntos más que en 2023!",
+   "fondo": "estudio",
+   "variante_fondo": 2,
+   "camara": "alejar",
+   "transicion": "destello",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "PARTICIPACIÓN",
+   "titulo": "¿CUÁNTOS\nVOTARON?",
+   "resaltar": [
+    "VOTARON?"
+   ],
+   "golpes": [
+    "80",
+    "13"
+   ],
+   "elementos": [
+    {
+     "activo": "Ballot box with ballot",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "zoom",
+     "anim": "latir"
+    },
+    {
+     "activo": "Busts in silhouette",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "participación",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "activo": "Chart increasing",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "13",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "decimales": 2,
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 79.52,
+     "miles": true,
+     "formato": "{v} %",
+     "px": 120,
+     "x": 0.5,
+     "y": 0.57,
+     "en": "80",
+     "dur": 0.9,
+     "color": "lima"
+    },
+    {
+     "tipo": "texto",
+     "texto": "2023: 66,59 % · CASI +13 PUNTOS",
+     "px": 44,
+     "x": 0.5,
+     "y": 0.625,
+     "en": "13",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "aviso",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "80"
+    ],
+    [
+     "ding",
+     "13"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "resultado",
+   "say": "¿Quién suma 176? PP y Vox: 186. PP y PSOE: 250. El PSOE con todos los demás, sin PP ni Vox: 164.",
+   "fondo": "salon",
+   "variante_fondo": 2,
+   "camara": "subir",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "¿QUIÉN SUMA?",
+   "titulo": "¿QUIÉN SUMA 176?",
+   "resaltar": [
+    "176?"
+   ],
+   "golpes": [
+    "186",
+    "250",
+    "164"
+   ],
+   "elementos": [
+    {
+     "activo": "Balance scale",
+     "x": 0.5,
+     "y": 0.44,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "zoom",
+     "anim": "balancear"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PP + VOX = 186 · LLEGA",
+     "px": 50,
+     "x": 0.5,
+     "y": 0.6,
+     "en": "Vox",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche",
+     "sale_en": "PSOE"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PP + PSOE = 250 · LLEGA",
+     "px": 50,
+     "x": 0.5,
+     "y": 0.6,
+     "en": "PSOE",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche",
+     "sale_en": "PSOE#2"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PSOE + LOS DEMÁS = 164 · NO LLEGA",
+     "px": 44,
+     "x": 0.5,
+     "y": 0.6,
+     "en": "PSOE#2",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "blanco",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "Vox"
+    ],
+    [
+     "pop",
+     "PSOE"
+    ],
+    [
+     "pop",
+     "PSOE#2"
+    ]
+   ],
+   "ritmo": 0.8,
+   "pausa": 0.2
+  },
+  {
+   "beat": "cta",
+   "say": "¿Qué pacto crees que saldrá? ¡Te leo en comentarios!",
+   "fondo": "estudio",
+   "variante_fondo": 0,
+   "camara": "fija",
+   "transicion": "fundido",
+   "foco": [
+    0.5,
+    0.49
+   ],
+   "chip": "TU OPINIÓN",
+   "titulo": "¿QUÉ PACTO\nSALDRÁ?",
+   "resaltar": [
+    "PACTO"
+   ],
+   "golpes": [
+    "pacto",
+    "comentarios"
+   ],
+   "elementos": [
+    {
+     "activo": "Handshake",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "balancear"
+    },
+    {
+     "activo": "Thinking face",
+     "x": 0.16,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "saldrá",
+     "entrada": "pop",
+     "anim": "flotar"
+    },
+    {
+     "activo": "Speech balloon",
+     "x": 0.84,
+     "y": 0.31,
+     "tam": 0.14,
+     "en": "comentarios",
+     "entrada": "pop",
+     "anim": "latir"
+    },
+    {
+     "tipo": "texto",
+     "texto": "TE LEO EN COMENTARIOS",
+     "px": 62,
+     "x": 0.5,
+     "y": 0.58,
+     "en": "comentarios",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "comentarios"
+    ]
+   ],
+   "ritmo": 0.8
+  }
+ ]
+}
