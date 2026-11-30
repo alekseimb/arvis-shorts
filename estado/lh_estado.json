@@ -265,6 +265,28 @@
    "aprobado_por": "Aleksei en el chat (28/11/2026 09:05, «ARVIS, publica SH-039»; franja tras las elecciones del 29/11)",
    "franja": "30/11/2026 12:00",
    "yt": "OoXpM2RRK_A"
+  },
+  "SH-040": {
+   "fila": 41,
+   "fase": "4. Revisión",
+   "linea": "vida",
+   "tema": "T-005",
+   "idea": "T-005",
+   "categoria": "cotidiano",
+   "numero": 15,
+   "enfoque": "antes y después (2023 → 2026, partido a partido)",
+   "titulo": "¿Quién ha ganado las elecciones del 29N? Escaños de cada partido, quién sube y quién baja",
+   "nota": 69.5,
+   "rubrica": "5.0",
+   "duracion": 52.8,
+   "sha256": "789534fb3808869e",
+   "huella_contenido": "db84c5e0efd87b8c",
+   "huella_motor": "bbea4353fd49bd74",
+   "preparado": "30/11/2026 15:58",
+   "aprobado": false,
+   "voz": "sharvard_f_animada",
+   "intentos": 1,
+   "debilidades": "escena de sumas larga (9 s) con la balanza quieta: partirla en 3 golpes con cifra grande; pastillas de Vox y CC ~0,3 s y % de Vox sin narrar; siluetas genéricas en FA; botón NEW en inglés en Adelante Andalucía; doble código de color (partido frente a sube/baja): flechas para subir/bajar y colores de partido solo en el podio; gancho genérico: «¿Quién ganó el 29N si nadie llega a 176?»; fuentes de prensa (Interior ilegible); FA 13 (El Español) frente a FA 10 + Compromís 3 (Público)"
   }
  },
  "ideas": {
@@ -467,15 +489,23 @@
    "categoria": "cotidiano",
    "tema": "T-004",
    "leido": "28/11/2026"
+  },
+  "T-005": {
+   "fila": 35,
+   "estado": "En producción",
+   "categoria": "cotidiano",
+   "tema": "T-005",
+   "leido": "30/11/2026",
+   "sh": "SH-040",
+   "fuentes": [
+    "https://www.elespanol.com/elecciones/generales/",
+    "https://www.publico.es/resultados-elecciones/generales",
+    "https://www.publico.es/resultados-elecciones/generales/2023/",
+    "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/051026-sanchez-convocatoria-elecciones.aspx"
+   ]
   }
  },
  "ejecuciones": [
-  {
-   "fecha": "28/11/2026 09:01",
-   "modos": "C (chat)",
-   "resultado": "Aviso",
-   "resumen": "Chat 28/11: tema T-004 → SH-039 (56,6 s, QC 22/22) con CALIDAD 68,5 < 85: no subido, espera decisión de Aleksei"
-  },
   {
    "fecha": "28/11/2026 09:07",
    "modos": "C7 (chat)",
@@ -523,6 +553,12 @@
    "modos": "A",
    "resultado": "OK",
    "resumen": "14:47: supervisión; SH-039 confirmado público por la API (Publicado); sin temas de Aleksei"
+  },
+  {
+   "fecha": "30/11/2026 15:59",
+   "modos": "C (chat)",
+   "resultado": "Aviso",
+   "resumen": "Chat 15:58: SH-040 elecciones 29N (T-005) QC 22/22, CALIDAD 69,5 < 85; en 4. Revisión, espera a Aleksei"
   }
  ],
  "errores": [
@@ -711,7 +747,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "30/11/2026 14:50",
+ "actualizado": "30/11/2026 15:59",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
@@ -747,7 +783,11 @@
   "¿Pones más de 4 lavadoras a la semana? Sacude el filtro cada semana, según la OCU",
   "¿Mirar el móvil al despertar te arruina el día? Lo que sí está demostrado"
  ],
- "motor": {},
+ "motor": {
+  "huella_probada": "bbea4353fd49bd74",
+  "pytest": "OK 34 passed in 21.83s",
+  "fecha": "30/11/2026 14:56"
+ },
  "temas": {
   "PRUEBA-5.0": {
    "texto": "Prueba del sistema 5.0 con el tema ya investigado del grifo que gotea (IDEA-026)",
@@ -788,6 +828,14 @@
    "estado": "Publicada",
    "publicar": false,
    "sh": "SH-039"
+  },
+  "T-005": {
+   "texto": "Elecciones generales de España del 29 de noviembre de 2026: quién ha ganado, quién ha perdido y los puntos más importantes de cada partido",
+   "fecha": "30/11/2026 14:52",
+   "origen": "Aleksei",
+   "estado": "En revisión",
+   "publicar": false,
+   "sh": "SH-040"
   }
  },
  "voz": "sharvard_f_animada"
