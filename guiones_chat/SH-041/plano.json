@@ -1,0 +1,68 @@
+[
+ {
+  "id": "gancho_bateria",
+  "t0": 0.0,
+  "t1": 1.381,
+  "visual": "Titular «TU iPHONE PIERDE / BATERÍA» (rojo, latiendo) y batería 3D que baja de ámbar a rojo con flechas rojas de descarga"
+ },
+ {
+  "id": "gancho_tres",
+  "t0": 1.381,
+  "t1": 3.505,
+  "visual": "Título «3 AJUSTES QUE CASI NADIE REVISA» y tres tarjetas (engranaje, chincheta, teclado) numeradas 1-2-3 que entran en cascada"
+ },
+ {
+  "id": "p1_ruta",
+  "t0": 3.505,
+  "t1": 6.916,
+  "visual": "Cabecera «1 · SEGUNDO PLANO», engranaje y ruta Ajustes ▸ General ▸ Actualización en segundo plano: cada chip entra con su palabra"
+ },
+ {
+  "id": "p1_interruptores",
+  "t0": 6.916,
+  "t1": 9.098,
+  "visual": "Panel con 4 apps genéricas (Juego, Tienda, Mensajes, Noticias): se apagan Juego, Tienda y Noticias; Mensajes sigue activa"
+ },
+ {
+  "id": "p2_ruta",
+  "t0": 9.098,
+  "t1": 11.816,
+  "visual": "Cabecera «2 · UBICACIÓN», chincheta y ruta Privacidad y seguridad ▸ Localización"
+ },
+ {
+  "id": "p2_opciones",
+  "t0": 11.816,
+  "t1": 13.96,
+  "visual": "«Siempre» se tacha con una X roja; entra «Cuando se use la app» destacada con un check lima"
+ },
+ {
+  "id": "p3_oculto",
+  "t0": 13.96,
+  "t1": 15.082,
+  "visual": "Golpe de ritmo: un «3» enorme con resplandor y «EL OCULTO» en lima"
+ },
+ {
+  "id": "p3_ruta",
+  "t0": 15.082,
+  "t1": 17.85,
+  "visual": "Cabecera «3 · VIBRACIÓN DEL TECLADO», teclado y ruta Sonidos y vibraciones ▸ Respuesta del teclado"
+ },
+ {
+  "id": "p3_interruptor",
+  "t0": 17.85,
+  "t1": 21.689,
+  "visual": "Teclado vibrando con ondas cian; el interruptor «Vibración» se apaga y el teclado se queda quieto; entra la nota «Apple lo avisa en su soporte: puede afectar a la duración de la batería»"
+ },
+ {
+  "id": "cierre_bateria",
+  "t0": 21.689,
+  "t1": 24.349,
+  "visual": "Batería verde que sube con resplandor lima y tres filas con check: Segundo plano, Ubicación, Vibración del teclado"
+ },
+ {
+  "id": "cierre_pregunta",
+  "t0": 24.349,
+  "t1": 27.226,
+  "visual": "Bocadillo de comentario, «¿CUÁL TENÍAS ACTIVADO?» en lima, números 1-2-3 y «Dímelo en comentarios»"
+ }
+]

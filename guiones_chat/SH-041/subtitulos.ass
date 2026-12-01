@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Shorts,Inter,78,&H002EFFB0,&H00FAF3EE,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,5,90,150,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.87,Shorts,,0,0,0,,{\pos(510,1265)}{\k11}Tu {\k32}iPhone {\k37}pierde
+Dialogue: 0,0:00:00.87,0:00:01.82,Shorts,,0,0,0,,{\pos(510,1265)}{\k53}batería {\k16}por {\k26}tres
+Dialogue: 0,0:00:01.82,0:00:02.62,Shorts,,0,0,0,,{\pos(510,1265)}{\k42}ajustes {\k11}que {\k26}casi
+Dialogue: 0,0:00:02.62,0:00:03.58,Shorts,,0,0,0,,{\pos(510,1265)}{\k32}nadie {\k42}revisa.
+Dialogue: 0,0:00:03.58,0:00:03.95,Shorts,,0,0,0,,{\pos(510,1265)}{\k38}Uno:
+Dialogue: 0,0:00:03.95,0:00:04.51,Shorts,,0,0,0,,{\pos(510,1265)}{\k56}Ajustes,
+Dialogue: 0,0:00:04.51,0:00:05.13,Shorts,,0,0,0,,{\pos(510,1265)}{\k61}General,
+Dialogue: 0,0:00:05.13,0:00:07.00,Shorts,,0,0,0,,{\pos(510,1265)}{\k75}Actualización {\k9}en {\k38}segundo {\k33}plano.
+Dialogue: 0,0:00:07.00,0:00:07.74,Shorts,,0,0,0,,{\pos(510,1265)}{\k46}Apágala {\k12}en {\k17}las
+Dialogue: 0,0:00:07.74,0:00:09.17,Shorts,,0,0,0,,{\pos(510,1265)}{\k23}apps {\k11}que {\k17}no {\k69}necesitas.
+Dialogue: 0,0:00:09.17,0:00:09.54,Shorts,,0,0,0,,{\pos(510,1265)}{\k37}Dos:
+Dialogue: 0,0:00:09.54,0:00:10.85,Shorts,,0,0,0,,{\pos(510,1265)}{\k56}Privacidad {\k5}y {\k70}seguridad,
+Dialogue: 0,0:00:10.85,0:00:11.92,Shorts,,0,0,0,,{\pos(510,1265)}{\k75}Localización.
+Dialogue: 0,0:00:11.92,0:00:12.68,Shorts,,0,0,0,,{\pos(510,1265)}{\k36}Cambia {\k41}«Siempre»
+Dialogue: 0,0:00:12.68,0:00:13.30,Shorts,,0,0,0,,{\pos(510,1265)}{\k15}por {\k36}«Cuando {\k10}se
+Dialogue: 0,0:00:13.30,0:00:14.03,Shorts,,0,0,0,,{\pos(510,1265)}{\k20}use {\k10}la {\k20}app».
+Dialogue: 0,0:00:14.03,0:00:14.49,Shorts,,0,0,0,,{\pos(510,1265)}{\k46}Tres,
+Dialogue: 0,0:00:14.49,0:00:15.16,Shorts,,0,0,0,,{\pos(510,1265)}{\k10}el {\k57}oculto:
+Dialogue: 0,0:00:15.16,0:00:16.50,Shorts,,0,0,0,,{\pos(510,1265)}{\k41}Sonidos {\k5}y {\k87}vibraciones,
+Dialogue: 0,0:00:16.50,0:00:17.95,Shorts,,0,0,0,,{\pos(510,1265)}{\k51}Respuesta {\k15}del {\k46}teclado.
+Dialogue: 0,0:00:17.95,0:00:19.13,Shorts,,0,0,0,,{\pos(510,1265)}{\k27}Quita {\k11}la {\k80}vibración;
+Dialogue: 0,0:00:19.13,0:00:19.88,Shorts,,0,0,0,,{\pos(510,1265)}{\k11}la {\k38}propia {\k27}Apple
+Dialogue: 0,0:00:19.88,0:00:20.41,Shorts,,0,0,0,,{\pos(510,1265)}{\k32}avisa {\k11}de {\k11}que
+Dialogue: 0,0:00:20.41,0:00:21.76,Shorts,,0,0,0,,{\pos(510,1265)}{\k38}afecta {\k5}a {\k11}la {\k59}batería.
+Dialogue: 0,0:00:21.76,0:00:22.70,Shorts,,0,0,0,,{\pos(510,1265)}{\k28}Tres {\k66}ajustes,
+Dialogue: 0,0:00:22.70,0:00:23.41,Shorts,,0,0,0,,{\pos(510,1265)}{\k5}y {\k11}tu {\k55}batería
+Dialogue: 0,0:00:23.41,0:00:24.45,Shorts,,0,0,0,,{\pos(510,1265)}{\k44}aguanta {\k28}más.
+Dialogue: 0,0:00:24.45,0:00:24.97,Shorts,,0,0,0,,{\pos(510,1265)}{\k26}¿Cuál {\k11}de {\k16}los
+Dialogue: 0,0:00:24.97,0:00:26.35,Shorts,,0,0,0,,{\pos(510,1265)}{\k26}tres {\k42}tenías {\k57}activado?

@@ -1,0 +1,9 @@
+Tu iPhone pierde batería por tres ajustes que casi nadie revisa.
+
+Uno: Ajustes, General, Actualización en segundo plano. Apágala en las apps que no necesitas.
+
+Dos: Privacidad y seguridad, Localización. Cambia «Siempre» por «Cuando se use la app».
+
+Tres, el oculto: Sonidos y vibraciones, Respuesta del teclado. Quita la vibración; la propia Apple avisa de que afecta a la batería.
+
+Tres ajustes, y tu batería aguanta más. ¿Cuál de los tres tenías activado?

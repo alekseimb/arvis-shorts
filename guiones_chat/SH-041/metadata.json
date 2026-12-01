@@ -1,0 +1,27 @@
+{
+  "tema": "3 ajustes del iPhone que gastan batería y casi nadie revisa",
+  "titulos": [
+    "3 ajustes del iPhone que te roban batería",
+    "El ajuste oculto que gasta tu batería",
+    "Tu iPhone gasta batería por esto"
+  ],
+  "titulo_recomendado": "3 ajustes del iPhone que te roban batería",
+  "descripcion": "Tres ajustes del iPhone que casi nadie revisa y que gastan batería:\n\n1) Ajustes › General › Actualización en segundo plano → apágala en las apps que no necesitas.\n2) Ajustes › Privacidad y seguridad › Localización → cambia «Siempre» por «Cuando se use la app».\n3) Ajustes › Sonidos y vibraciones › Respuesta del teclado → quita la vibración. Apple avisa en su soporte de que puede afectar a la duración de la batería.\n\nMenús de iOS en español de España; en otros países pueden llamarse «Configuración».\n\n¿Cuál de los tres tenías activado? Cuéntamelo en comentarios.\n\nFuente: Soporte técnico de Apple, «Cambiar los sonidos o las vibraciones del teclado del iPhone» (support.apple.com/es-lamr/102463).\nVoz sintética: modelo Piper es_ES «sharvard» (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0). Música y gráficos propios.\n\n#Shorts #iPhone #TrucosiPhone #Batería #iOS #AhorrarBatería #Tecnología",
+  "hashtags": ["#Shorts", "#iPhone", "#TrucosiPhone", "#Batería", "#iOS", "#AhorrarBatería", "#Tecnología"],
+  "etiquetas": ["iPhone", "batería iPhone", "ahorrar batería", "trucos iPhone", "ajustes iPhone", "iOS", "actualización en segundo plano", "localización", "vibración del teclado"],
+  "categoria_youtube": "28",
+  "privacidad_recomendada": "private",
+  "contenido_sintetico": "Voz sintética declarada en la descripción; las imágenes son gráficos explicativos (no capturas reales)",
+  "duracion_s": 27.23,
+  "formato": "1080x1920, 30 fps, H.264 + AAC 48 kHz, −14 LUFS",
+  "archivos": {
+    "video": "short_final.mp4",
+    "video_make_4_6mb": "short_final_make.mp4",
+    "subtitulos": ["subtitulos.srt", "subtitulos.ass"]
+  },
+  "fuentes": [
+    "https://support.apple.com/es-lamr/102463",
+    "https://support.apple.com/es-lamr/101604",
+    "https://support.apple.com/es-lamr/102647"
+  ]
+}
