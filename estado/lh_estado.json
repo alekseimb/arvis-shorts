@@ -291,6 +291,24 @@
    "franja": "30/11/2026 18:51 (público al subir, por orden de Aleksei)",
    "yt": "7gBU8AahLEI",
    "publico": "30/11/2026 18:51 (API videos.insert: public; Make 5e824b39)"
+  },
+  "SH-041": {
+   "fila": 42,
+   "fase": "8. Subido",
+   "linea": "chat (motor propio)",
+   "tema": "T-006",
+   "categoria": "movil",
+   "numero": 16,
+   "titulo": "3 ajustes del iPhone que te roban batería",
+   "duracion": 27.2,
+   "sha256": "0627985f1dbbd32a",
+   "voz": "sharvard_f_animada",
+   "aprobado": true,
+   "preparado": "01/12/2026 20:20",
+   "subido": "01/12/2026 20:47",
+   "youtube": "NwUNI3AYQh8",
+   "privacidad": "private",
+   "guion": "guiones_chat/SH-041"
   }
  },
  "ideas": {
@@ -623,8 +641,8 @@
    35
   ]
  },
- "ultimo_sh": "SH-040",
- "ultimo_numero": 15,
+ "ultimo_sh": "SH-041",
+ "ultimo_numero": 16,
  "metricas": {
   "fecha": "01/12/2026 01:49",
   "videos": {
@@ -763,7 +781,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "01/12/2026 14:50",
+ "actualizado": "01/12/2026 20:48",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
@@ -852,6 +870,14 @@
    "estado": "Publicada",
    "publicar": false,
    "sh": "SH-040"
+  },
+  "T-006": {
+   "texto": "3 ajustes del iPhone que gastan batería (segundo plano, localización, vibración del teclado) · producido en el chat con motor propio, fuera de la línea de la vida",
+   "fecha": "01/12/2026 20:46",
+   "origen": "Aleksei",
+   "estado": "Subido en privado",
+   "publicar": false,
+   "sh": "SH-041"
   }
  },
  "voz": "sharvard_f_animada"
