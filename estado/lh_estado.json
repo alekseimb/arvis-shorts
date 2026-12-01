@@ -511,12 +511,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "29/11/2026 01:50",
-   "modos": "A,B",
-   "resultado": "OK",
-   "resumen": "01:47: supervisión sin vencidos ni colgados; Make OK (41 registros); métricas de 13 vídeos; ahorro ×1,1; SH-039 programado 30/11 12:00; sin temas de Aleksei"
-  },
-  {
    "fecha": "29/11/2026 08:49",
    "modos": "A",
    "resultado": "OK",
@@ -563,6 +557,12 @@
    "modos": "A,B",
    "resultado": "OK",
    "resumen": "Supervisión OK (Make sano, almacén 42); métricas de 15 Shorts; pesos ahorro 1,2 y cotidiano 1,1; sin temas de Aleksei"
+  },
+  {
+   "fecha": "01/12/2026 08:49",
+   "modos": "A",
+   "resultado": "OK",
+   "resumen": "08:47: supervisión sin vencidos ni colgados; Make sano (almacén 42); sin temas de Aleksei"
   }
  ],
  "errores": [
@@ -739,9 +739,9 @@
   "fecha": "30/11/2026 01:49"
  },
  "make": {
-  "ultima_revision": "30/11/2026 01:48",
+  "ultima_revision": "01/12/2026 08:48",
   "estado": "OK",
-  "almacen_registros": 41,
+  "almacen_registros": 42,
   "nota": "scenarios_list: 8260243 y 8260190 activos, válidos, dlq 0",
   "ultima_consulta": "30/11/2026 01:48 metricas-lh (13 vídeos, todos public)"
  },
@@ -763,7 +763,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "01/12/2026 01:50",
+ "actualizado": "01/12/2026 08:49",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
