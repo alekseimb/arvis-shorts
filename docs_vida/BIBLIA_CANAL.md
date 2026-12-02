@@ -19,7 +19,8 @@ Versión 1.0 · 02/12/2026 (idea del playbook «Faceless YouTube», aplicada por
 | SH-031 | 1.004 | temperatura de la nevera | «¿A qué temperatura tienes la nevera?» |
 | SH-027 | 933 | en qué gasta la lavadora | «¿Sabes en qué gasta de verdad tu lavadora?» |
 | SH-032 | 864 | filtro de la lavadora | «¿Pones más de 4 lavadoras a la semana?» |
-- Patrón común: **un electrodoméstico o un gasto de casa que todos tienen** + pregunta directa de 4–7 palabras que habla de **«tu/tienes/dejas»** + cifra oficial antes de los 3 s + 3 pasos + 22–36 s.
+- Patrón común: **un electrodoméstico o un gasto de casa que todos tienen** + pregunta directa de 4–7 palabras que habla de **«tu/tienes/dejas»** + el dato del problema (cifra oficial) antes de los 3 s + 3 pasos + 22–36 s.
+- Regla del gancho (tarea, 28/11/2026): en los 3 primeros segundos y en el texto de portada **no se revela la solución, el truco ni el nombre de la herramienta**; la cifra que se adelanta es la del problema, nunca la del arreglo.
 - Lo que menos ha funcionado: temas fuera de la casa (SH-037 «por qué deslizan tu vídeo», 127; SH-038 «móvil al despertar», 72) y vídeos largos (> 50 s) con muchas cifras.
 - La actualidad puede dar picos (SH-040, 986 en 2 días), pero no es la línea del canal: no se cambia la estrategia por un solo vídeo.
 - Ojo: los vídeos antiguos llevan más días publicados; con retención (T-045) esto se revisará.
