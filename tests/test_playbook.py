@@ -75,3 +75,14 @@ def test_llamadas_detalle(tmp_path):
     ls = tendencias.llamadas_detalle(c)
     assert [x["key"] for x in ls] == ["temas-lh-v1", "temas-lh-c"]
     assert ls[1]["url"] == "/v3/channels"
+
+
+def test_matizar_conserva_alfa_y_cambia_color():
+    from PIL import Image
+    from arvis_vida import motor
+    im = Image.new("RGBA", (8, 8), (40, 120, 255, 0))
+    im.putpixel((2, 2), (40, 120, 255, 255))
+    out = motor._matizar(im, (235, 170, 40))
+    assert out.getchannel("A").getpixel((2, 2)) == 255 and out.getchannel("A").getpixel((0, 0)) == 0
+    r, g, b, _ = out.getpixel((2, 2))
+    assert r > b   # pasa de azul a ámbar

@@ -1,0 +1,603 @@
+{
+ "voice": "sharvard_f_animada",
+ "categoryId": "26",
+ "id": "SH-042",
+ "numero": 17,
+ "tema": "T-007",
+ "categoria": "cocina",
+ "enfoque": "error común (propuesta con datos IDEA-033, elegida por Aleksei)",
+ "gancho_tecnica": "pregunta sobre un error sin decir cuál",
+ "variante": 2,
+ "musica": {
+  "semilla": 5,
+  "nivel_db": -19
+ },
+ "palabra_clave": "aceite fregadero",
+ "title": "¿Tiras el aceite por el fregadero? Se estima que 1 litro puede contaminar 1000 L de agua",
+ "titulos_candidatos": [
+  "¿Tiras el aceite por el fregadero? Se estima que 1 litro puede contaminar 1000 L de agua",
+  "El error de después de cocinar que puede atascar tu fregadero",
+  "¿Se te atasca el fregadero? Mira qué haces con el aceite",
+  "Aceite por el fregadero: por qué no deberías hacerlo nunca",
+  "¿Qué haces con el aceite de freír? Así se hace bien",
+  "Un litro de aceite, mil litros de agua: el error del fregadero",
+  "¿Echas el aceite usado por el fregadero aunque sea poco?",
+  "Dónde tirar el aceite usado (y dónde nunca)",
+  "El gesto después de freír que puede atascar tus tuberías",
+  "¿Aceite al fregadero «porque es poquito»? Mal hecho"
+ ],
+ "description": "Tirar el aceite por el fregadero, aunque sea poco, tiene riesgo de atascar las tuberías, según el Ministerio para la Transición Ecológica (MITECO). Además, se estima que un litro de aceite puede contaminar mil litros de agua. Guárdalo en un envase cerrado y llévalo al punto limpio de tu barrio.",
+ "hashtags": [
+  "#Shorts",
+  "#lifehacks",
+  "#trucosdecasa",
+  "#cocina",
+  "#reciclaje"
+ ],
+ "tags": [
+  "aceite fregadero",
+  "aceite usado",
+  "dónde tirar el aceite",
+  "fregadero atascado",
+  "atasco tuberías",
+  "punto limpio",
+  "reciclar aceite",
+  "trucos de cocina",
+  "trucos de casa",
+  "lifehacks"
+ ],
+ "comentario_fijado": "¿Y tú qué haces con el aceite de freír: botella y punto limpio o… directo al fregadero? Confiesa 👇",
+ "sources": [
+  "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html"
+ ],
+ "hechos": [
+  {
+   "dato": "se estima que un litro de aceite puede contaminar mil litros de agua",
+   "cita": "Se estima que un litro de aceite puede contaminar mil litros de agua.",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html",
+   "leido": "02/12/2026"
+  },
+  {
+   "dato": "no tirar el aceite usado por el fregadero ni siquiera en cantidades pequeñas",
+   "cita": "Desechar los aceites de cocina usados, incluso en cantidades pequeñas, por fregaderos",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html",
+   "leido": "02/12/2026"
+  },
+  {
+   "dato": "tirarlo por el fregadero tiene riesgo de atascar las tuberías",
+   "cita": "Tal acción implica riesgo de atascos de tuberías",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html",
+   "leido": "02/12/2026"
+  },
+  {
+   "dato": "hay que guardar el aceite usado en envases cerrados",
+   "cita": "Los usuarios tienen que almacenar el aceite en envases cerrados",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html",
+   "leido": "02/12/2026"
+  },
+  {
+   "dato": "se lleva a los puntos limpios (fijos, móviles o de barrio)",
+   "cita": "Puntos limpios fijos, móviles o de barrio",
+   "url": "https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/flujos/domesticos/fracciones/aceites-cocina.html",
+   "leido": "02/12/2026"
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "say": "¿Cometes este error justo después de cocinar?",
+   "fondo": "cocina",
+   "variante_fondo": 0,
+   "camara": "empuje",
+   "foco": [
+    0.5,
+    0.46
+   ],
+   "titulo": "¿COMETES\nESTE ERROR?",
+   "resaltar": [
+    "ERROR?"
+   ],
+   "titulo_en": -0.12,
+   "titulo_y": 0.125,
+   "golpes": [
+    "error"
+   ],
+   "elementos": [
+    {
+     "activo": "sarten",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.5,
+     "en": -0.14,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "pregunta",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "Cometes",
+     "entrada": "pop",
+     "anim": "balancear"
+    },
+    {
+     "tipo": "texto",
+     "texto": "DESPUÉS DE COCINAR",
+     "px": 64,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "justo",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "aviso",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "golpe",
+     "error"
+    ],
+    [
+     "tic",
+     "justo"
+    ]
+   ]
+  },
+  {
+   "beat": "problema",
+   "say": "¡Ojo! Echar el aceite por el fregadero, aunque sea poco, puede atascar las tuberías.",
+   "fondo": "cocina",
+   "variante_fondo": 1,
+   "camara": "alejar",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "¿ACEITE AL\nFREGADERO?",
+   "resaltar": [
+    "FREGADERO?"
+   ],
+   "golpes": [
+    "atascar"
+   ],
+   "elementos": [
+    {
+     "activo": "sarten",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.5,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "gotas",
+     "x": 0.5,
+     "y": 0.55,
+     "ancho": 0.06,
+     "alto": 0.1,
+     "en": "aceite",
+     "densidad": 5,
+     "vida": 0.8,
+     "tam": 0.04,
+     "tinte": [
+      235,
+      170,
+      40
+     ]
+    },
+    {
+     "activo": "Cross mark",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "atascar",
+     "entrada": "pop",
+     "anim": "vibrar"
+    },
+    {
+     "tipo": "texto",
+     "texto": "RIESGO DE ATASCOS · MITECO",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "poco",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "rojo",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "salpicadura",
+     "fregadero"
+    ],
+    [
+     "error",
+     "atascar"
+    ]
+   ]
+  },
+  {
+   "beat": "problema",
+   "say": "Y se estima que un solo litro de aceite puede contaminar mil litros de agua.",
+   "fondo": "estudio",
+   "variante_fondo": 1,
+   "camara": "izq",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "1 LITRO DE\nACEITE…",
+   "resaltar": [
+    "ACEITE…"
+   ],
+   "golpes": [
+    "mil"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 1000,
+     "formato": "{v} L",
+     "px": 210,
+     "x": 0.5,
+     "y": 0.355,
+     "en": "litro",
+     "dur": 1.6,
+     "color": "aviso"
+    },
+    {
+     "tipo": "texto",
+     "texto": "DE AGUA · SE ESTIMA · MITECO",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.435,
+     "en": "contaminar",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    },
+    {
+     "activo": "banera",
+     "x": 0.6,
+     "y": 0.53,
+     "tam": 0.32,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "frasco",
+     "x": 0.22,
+     "y": 0.55,
+     "tam": 0.14,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "gotas",
+     "x": 0.6,
+     "y": 0.47,
+     "ancho": 0.2,
+     "alto": 0.06,
+     "en": "agua",
+     "densidad": 4,
+     "vida": 0.8,
+     "tam": 0.03
+    }
+   ],
+   "sfx": [
+    [
+     "golpe",
+     "mil"
+    ],
+    [
+     "salpicadura",
+     "agua"
+    ]
+   ]
+  },
+  {
+   "beat": "tutorial",
+   "paso": 1,
+   "say": "Uno: guárdalo en un envase cerrado, como una botella vieja.",
+   "fondo": "cocina",
+   "variante_fondo": 2,
+   "camara": "der",
+   "transicion": "destello",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "ENVASE\nCERRADO",
+   "resaltar": [
+    "CERRADO"
+   ],
+   "golpes": [
+    "cerrado"
+   ],
+   "elementos": [
+    {
+     "activo": "frasco",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.46,
+     "en": 0.0,
+     "entrada": "izq",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "sarten",
+     "x": 0.17,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "gotas",
+     "x": 0.5,
+     "y": 0.3,
+     "ancho": 0.03,
+     "alto": 0.08,
+     "en": "guárdalo",
+     "densidad": 4,
+     "vida": 0.7,
+     "tam": 0.035,
+     "tinte": [
+      235,
+      170,
+      40
+     ]
+    },
+    {
+     "tipo": "sello",
+     "simbolo": "check",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "cerrado"
+    },
+    {
+     "tipo": "texto",
+     "texto": "CON TAPA, BIEN CERRADO",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "envase",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "envase"
+    ],
+    [
+     "exito",
+     "cerrado"
+    ]
+   ]
+  },
+  {
+   "beat": "tutorial",
+   "paso": 2,
+   "say": "Dos: cuando esté lleno, llévalo al punto limpio de tu barrio.",
+   "fondo": "salon",
+   "variante_fondo": 1,
+   "camara": "bajar",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "AL PUNTO\nLIMPIO",
+   "resaltar": [
+    "LIMPIO"
+   ],
+   "golpes": [
+    "limpio"
+   ],
+   "elementos": [
+    {
+     "activo": "Recycling symbol",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.46,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "frasco",
+     "x": 0.17,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "casa",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "llévalo",
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PUNTO LIMPIO",
+     "px": 68,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "llévalo",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "tic",
+     "lleno"
+    ],
+    [
+     "exito",
+     "limpio"
+    ]
+   ]
+  },
+  {
+   "beat": "resultado",
+   "say": "¡Menos atascos y agua más limpia!",
+   "fondo": "estudio",
+   "variante_fondo": 2,
+   "camara": "empuje",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "AGUA MÁS\nLIMPIA",
+   "resaltar": [
+    "LIMPIA"
+   ],
+   "golpes": [
+    "limpia"
+   ],
+   "elementos": [
+    {
+     "activo": "Water wave",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.46,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "sello",
+     "simbolo": "check",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "Menos"
+    },
+    {
+     "tipo": "texto",
+     "texto": "MENOS ATASCOS",
+     "px": 68,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "Menos",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "brillos",
+     "x": 0.5,
+     "y": 0.45,
+     "ancho": 0.5,
+     "alto": 0.15,
+     "en": "agua",
+     "densidad": 8,
+     "vida": 0.9,
+     "tam": 0.04
+    }
+   ],
+   "sfx": [
+    [
+     "exito",
+     "Menos"
+    ],
+    [
+     "salpicadura",
+     "agua"
+    ]
+   ]
+  },
+  {
+   "beat": "cta",
+   "say": "Guárdalo y sígueme: un truco de casa cada día.",
+   "fondo": "cocina",
+   "variante_fondo": 0,
+   "camara": "empuje",
+   "transicion": "fundido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "GUÁRDALO\nY SÍGUEME",
+   "resaltar": [
+    "GUÁRDALO"
+   ],
+   "elementos": [
+    {
+     "activo": "guardar",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "latir"
+    },
+    {
+     "activo": "sarten",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "texto",
+     "texto": "UN TRUCO DE CASA CADA DÍA",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "sígueme",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "sígueme"
+    ]
+   ]
+  }
+ ]
+}

@@ -196,6 +196,8 @@ class Elemento:
             icon = {"monedas": "moneda", "gotas": "gota", "nieve": "copo", "brillos": "brillos", "rayos": "rayo", "billetes": "billete_alas",
                     "corazones": "corazon", "hojas": "hoja", "hielo": "hielo", "fuego": "fuego"}.get(clase)
             self.sprite_p = activos.icono(icon, int(W * self.s.get("tam", 0.09) * 1.3)) if icon else None
+            if self.sprite_p is not None and self.s.get("tinte"):   # 02/12/2026: p. ej. gotas de aceite ámbar, sin perder el volumen
+                self.sprite_p = _matizar(self.sprite_p, tuple(int(v) for v in self.s["tinte"])[:3])
             self.blob = _blob(120)
         # contador, barra y flecha se dibujan en cada fotograma
 
@@ -479,6 +481,17 @@ def _blob(r):
 
 
 _TINT = {}
+
+
+def _matizar(im, col):
+    """Cambia el color de un sprite conservando sus luces y sombras (no lo deja plano como _tintar)."""
+    from PIL import ImageOps
+    g = ImageOps.grayscale(im.convert("RGB"))
+    oscuro = tuple(int(v * 0.35) for v in col)
+    claro = tuple(min(255, int(v + (255 - v) * 0.8)) for v in col)
+    out = ImageOps.colorize(g, black=oscuro, white=claro, mid=col).convert("RGBA")
+    out.putalpha(im.getchannel("A"))
+    return out
 
 
 def _tintar(im, col):
