@@ -20,7 +20,8 @@ DOMINIOS_FIABLES = ("support.google.com/youtube", "blog.youtube",   # fuente pri
                     "europa.eu", "who.int", "juntadeandalucia.es", "gencat.cat", "euskadi.eus", "gva.es", "xunta.gal", "jcyl.es",
                     "madrid.es", "bcn.cat", "cnmc.es", "miteco.gob.es", "mapa.gob.es", "efsa.europa.eu", "fao.org", "csic.es",
                     "ree.es", "omie.es", "dgt.es", "bde.es", "cnmv.es", "carm.es", "navarra.es", "aragon.es", "castillalamancha.es",
-                    "larioja.org", "asturias.es", "cantabria.es", "caib.es", "gobiernodecanarias.org", "juntaex.es")
+                    "larioja.org", "asturias.es", "cantabria.es", "caib.es", "gobiernodecanarias.org", "juntaex.es",
+                    "canaldeisabelsegunda.es", "proteccioncivil.es", "codigotecnico.org")   # 02/12/2026: temas propuestos con datos
 # Frases que nunca pueden aparecer como consejo (se permiten solo como advertencia «nunca…» y con fuente)
 PELIGROSOS = [
     (r"lej[ií]a.{0,40}(amon[ií]aco|vinagre|salfum[aá]n|[aá]cido|alcohol)|(amon[ií]aco|vinagre|salfum[aá]n).{0,40}lej[ií]a", "mezcla de productos de limpieza"),
@@ -130,7 +131,55 @@ def validar(g, titulos_publicados=()):
     for t in titulos_publicados:
         if difflib.SequenceMatcher(None, _norm(g.get("title", "")), _norm(t)).ratio() >= 0.62:
             errores.append("título casi igual a uno publicado: «%s»" % t)
+    avisos.extend(seo(g))
     return {"ok": not errores, "errores": errores, "avisos": avisos}
+
+
+# --- SEO (02/12/2026, lista del playbook adaptada a Shorts; ver docs_vida/BIBLIA_CANAL.md §6) ---
+# Solo avisos «SEO: …» (no bloquean: los guiones anteriores no tienen estos campos). El guionista los resuelve todos.
+MIN_TITULOS, MAX_COMENTARIO, TAGS = 10, 300, (8, 15)
+
+
+def _plano(t):
+    t = unicodedata.normalize("NFKD", str(t).lower())
+    return " " + re.sub(r"[^a-z0-9ñ% ]+", " ", "".join(c for c in t if not unicodedata.combining(c))) + " "
+
+
+def _contiene(texto, clave):
+    palabras = [w for w in _plano(clave).split() if len(w) > 2] or _plano(clave).split()
+    return bool(palabras) and all((" %s" % w) in _plano(texto) for w in palabras)
+
+
+def seo(g):
+    av, clave, titulo = [], (g.get("palabra_clave") or "").strip(), g.get("title", "")
+    desc = (g.get("description") or "").strip()
+    primera = re.split(r"(?<=[.!?])\s", desc, maxsplit=1)[0] if desc else ""
+    if not clave:
+        av.append("SEO: falta «palabra_clave» (lo que la gente buscaría en YouTube)")
+    else:
+        if not _contiene(titulo, clave):
+            av.append("SEO: la palabra clave «%s» no está en el título" % clave)
+        if not _contiene(primera, clave):
+            av.append("SEO: la palabra clave «%s» no está en la primera frase de la descripción" % clave)
+    cands = [c.strip() for c in g.get("titulos_candidatos", []) if str(c).strip()]
+    if len({_norm(c) for c in cands}) < MIN_TITULOS:
+        av.append("SEO: hacen falta %d títulos candidatos distintos en «titulos_candidatos» (hay %d)" % (MIN_TITULOS, len(set(map(_norm, cands)))))
+    elif _norm(titulo) not in {_norm(c) for c in cands}:
+        av.append("SEO: el «title» tiene que ser uno de los «titulos_candidatos»")
+    largos = [c for c in cands if len(c) > 100]
+    if largos:
+        av.append("SEO: %d títulos candidatos pasan de 100 caracteres" % len(largos))
+    if len(desc) < 80:
+        av.append("SEO: descripción muy corta (%d caracteres; 2–4 frases)" % len(desc))
+    n = len(g.get("tags", []))
+    if not TAGS[0] <= n <= TAGS[1]:
+        av.append("SEO: %d etiquetas (entre %d y %d)" % (n, TAGS[0], TAGS[1]))
+    com = (g.get("comentario_fijado") or "").strip()
+    if not com:
+        av.append("SEO: falta «comentario_fijado» (pregunta o reto para fijar; lo publica Aleksei)")
+    elif len(com) > MAX_COMENTARIO or re.search(r"https?://|www\.", com):
+        av.append("SEO: «comentario_fijado» sin enlaces y de ≤ %d caracteres" % MAX_COMENTARIO)
+    return av
 
 
 def main():

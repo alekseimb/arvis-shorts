@@ -122,6 +122,8 @@ def producir(ruta, out, publicados=()):
                              "elementos": [el.get("activo") or el.get("tipo") for el in e.get("elementos", [])]} for e in g["escenas"]],
                 "sha256": sha, "archivo_make": os.path.basename(info["make"]), "archivo_hq": os.path.basename(info["hq"]),
                 "descripcion": g["_descripcion"], "tags": g.get("tags", []), "categoryId": g.get("categoryId", "26"),
+                "seo": {"palabra_clave": g.get("palabra_clave", ""), "titulos_candidatos": g.get("titulos_candidatos", []),
+                        "comentario_fijado": g.get("comentario_fijado", "")},   # 02/12/2026: lista SEO (BIBLIA_CANAL §6)
                 "intentos": intentos, "segundos_produccion": round(time.time() - t_ini, 1), "segundos_render": info["segundos_render"],
                 "motor": "arvis_vida %s" % __version__, "stills": m.stills, "containsSyntheticMedia": False,
                 "firma": {"variante": g.get("variante"), "pasos": ["%s|%s|%s" % (e.get("fondo"), e.get("camara", "empuje"), e.get("transicion", "barrido"))
@@ -140,7 +142,8 @@ def producir(ruta, out, publicados=()):
     print(json.dumps({"ok": not fallos, "qc": "%d/%d" % (rep["passed"], rep["total"]), "fallos": fallos, "retencion": ret["total"],
                       "duracion": rep["duration_s"], "mb": rep["mb"], "lufs": rep["lufs"], "segundos": rep["segundos_produccion"],
                       "intentos": len(intentos), "huella_contenido": rep["huella_contenido"], "sha256": sha[:16],
-                      "avisos_guion": rep["avisos_guion"], "sonda": rep.get("sonda")}, ensure_ascii=False, indent=1))
+                      "avisos_guion": rep["avisos_guion"], "sonda": rep.get("sonda"),
+                      "comentario_fijado": g.get("comentario_fijado", "")}, ensure_ascii=False, indent=1))
     return 0 if not fallos else 1
 
 
