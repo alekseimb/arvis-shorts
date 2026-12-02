@@ -309,6 +309,28 @@
    "youtube": "NwUNI3AYQh8",
    "privacidad": "private",
    "guion": "guiones_chat/SH-041"
+  },
+  "SH-042": {
+   "fila": 43,
+   "fase": "4. Revisión",
+   "linea": "vida",
+   "tema": "T-007",
+   "idea": "IDEA-033",
+   "categoria": "cocina",
+   "numero": 17,
+   "enfoque": "error común",
+   "titulo": "¿Tiras el aceite por el fregadero? Se estima que 1 litro puede contaminar 1000 L de agua",
+   "nota": 57.0,
+   "rubrica": "5.0",
+   "duracion": 25.1,
+   "sha256": "bdcb4d3138e1ea0f",
+   "huella_contenido": "f7794cd63c13093a",
+   "huella_motor": "660b7d9a7874990d",
+   "preparado": "02/12/2026 14:45",
+   "aprobado": false,
+   "voz": "sharvard_f_animada",
+   "intentos": 2,
+   "debilidades": "espera la decisión de Aleksei; faltan objetos 3D: fregadero de cocina, botella con embudo, contenedor de aceite; gancho y problema con la misma sartén"
   }
  },
  "ideas": {
@@ -786,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "02/12/2026 08:49",
+ "actualizado": "02/12/2026 14:43",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
@@ -823,9 +845,9 @@
   "¿Mirar el móvil al despertar te arruina el día? Lo que sí está demostrado"
  ],
  "motor": {
-  "huella_probada": "bbea4353fd49bd74",
-  "pytest": "OK 34 passed in 21.83s",
-  "fecha": "30/11/2026 14:56"
+  "huella_probada": "660b7d9a7874990d",
+  "pytest": "OK 34 passed in 17.79s",
+  "fecha": "02/12/2026 14:23"
  },
  "temas": {
   "PRUEBA-5.0": {
@@ -883,6 +905,14 @@
    "estado": "Subido en privado",
    "publicar": false,
    "sh": "SH-041"
+  },
+  "T-007": {
+   "texto": "Fregadero que se atasca: el aceite usado y las toallitas no van por el fregadero ni el váter (IDEA-033, propuesta con datos)",
+   "fecha": "02/12/2026 14:22",
+   "origen": "Aleksei",
+   "estado": "Espera decisión (nota 57)",
+   "publicar": false,
+   "sh": "SH-042"
   }
  },
  "voz": "sharvard_f_animada"
