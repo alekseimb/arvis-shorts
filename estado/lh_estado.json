@@ -551,12 +551,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "30/11/2026 15:59",
-   "modos": "C (chat)",
-   "resultado": "Aviso",
-   "resumen": "Chat 15:58: SH-040 elecciones 29N (T-005) QC 22/22, CALIDAD 69,5 < 85; en 4. Revisión, espera a Aleksei"
-  },
-  {
    "fecha": "30/11/2026 18:52",
    "modos": "C7 (chat)",
    "resultado": "OK",
@@ -603,6 +597,12 @@
    "modos": "A,B",
    "resultado": "OK",
    "resumen": "01:47 supervisión sin vencidos; Make sano (almacén 49); métricas de 15 vídeos; pesos ahorro 1,25 / cotidiano 1,0; sin temas de Aleksei"
+  },
+  {
+   "fecha": "03/12/2026 08:48",
+   "modos": "A",
+   "resultado": "OK",
+   "resumen": "08:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); sin temas de Aleksei ni Shorts aprobados"
   }
  ],
  "errores": [
@@ -808,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "03/12/2026 01:49",
+ "actualizado": "03/12/2026 08:48",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
