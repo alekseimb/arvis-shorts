@@ -551,12 +551,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "01/12/2026 01:50",
-   "modos": "A,B",
-   "resultado": "OK",
-   "resumen": "Supervisión OK (Make sano, almacén 42); métricas de 15 Shorts; pesos ahorro 1,2 y cotidiano 1,1; sin temas de Aleksei"
-  },
-  {
    "fecha": "01/12/2026 08:49",
    "modos": "A",
    "resultado": "OK",
@@ -603,6 +597,12 @@
    "modos": "A",
    "resultado": "OK",
    "resumen": "14:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); sin temas de Aleksei ni Shorts aprobados"
+  },
+  {
+   "fecha": "04/12/2026 01:49",
+   "modos": "A,B",
+   "resultado": "OK",
+   "resumen": "Supervisión sin vencidos; Make sano (almacén 49); métricas de 15 vídeos, pesos sin cambios; sin temas de Aleksei"
   }
  ],
  "errores": [
@@ -640,7 +640,7 @@
  "pendiente": [
   "ARVIS 5.0 (26/11): la tarea ya no elige temas. Producción solo de temas de Aleksei («ARVIS, nuevo Short» en el chat).",
   "Revisar con Aleksei quitar de la tarea los conectores que no usa (higgs, videoslash, Figma, Netlify, Notion, Gmail, Calendar, Windsor, Docs, Canva)",
-  "03/12 01:47: métricas de 15 vídeos (pesos ahorro 1,25 / cotidiano 1,0); sin temas de Aleksei en cola. SH-041 privado (subido desde el chat, sin franja); SH-042 en «4. Revisión» espera decisión de Aleksei."
+  "04/12 01:47: métricas de 15 vídeos (pesos sin cambios: ahorro 1,25 / cotidiano 1,0); sin temas de Aleksei en cola. SH-041 privado (subido desde el chat, sin franja); SH-042 en «4. Revisión» espera decisión de Aleksei."
  ],
  "reglas": {
   "franjas": [
@@ -666,97 +666,97 @@
  "ultimo_sh": "SH-041",
  "ultimo_numero": 16,
  "metricas": {
-  "fecha": "03/12/2026 01:48",
+  "fecha": "04/12/2026 01:48",
   "videos": {
    "SH-024": {
     "vistas": 33,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 340.3
+    "horas": 364.3
    },
    "SH-025": {
-    "vistas": 211,
+    "vistas": 215,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 318.8
+    "horas": 342.8
    },
    "SH-026": {
     "vistas": 220,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 318.8
+    "horas": 342.8
    },
    "SH-027": {
     "vistas": 936,
     "me_gusta": 8,
     "comentarios": 0,
-    "horas": 301.8
+    "horas": 325.8
    },
    "SH-028": {
     "vistas": 518,
     "me_gusta": 7,
     "comentarios": 0,
-    "horas": 296.8
+    "horas": 320.8
    },
    "SH-030": {
     "vistas": 1026,
     "me_gusta": 9,
-    "horas": 277.8,
+    "horas": 301.8,
     "comentarios": 0
    },
    "SH-031": {
     "vistas": 1004,
     "me_gusta": 13,
-    "horas": 272.8,
+    "horas": 296.8,
     "comentarios": 0
    },
    "SH-032": {
     "vistas": 864,
     "me_gusta": 13,
     "comentarios": 0,
-    "horas": 253.8
+    "horas": 277.8
    },
    "SH-033": {
-    "vistas": 445,
+    "vistas": 448,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 164.6
+    "horas": 188.6
    },
    "SH-036": {
     "vistas": 318,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 148.2
+    "horas": 172.2
    },
    "SH-035": {
     "vistas": 289,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 133.8
+    "horas": 157.8
    },
    "SH-037": {
-    "vistas": 127,
+    "vistas": 130,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 128.8
+    "horas": 152.8
    },
    "SH-038": {
     "vistas": 72,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 124.8
+    "horas": 148.8
    },
    "SH-039": {
-    "vistas": 305,
+    "vistas": 311,
     "me_gusta": 2,
     "comentarios": 0,
-    "horas": 112.4
+    "horas": 136.4
    },
    "SH-040": {
-    "vistas": 1080,
+    "vistas": 1090,
     "me_gusta": 6,
     "comentarios": 0,
-    "horas": 54.9
+    "horas": 78.9
    }
   }
  },
@@ -808,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "03/12/2026 14:50",
+ "actualizado": "04/12/2026 01:49",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
