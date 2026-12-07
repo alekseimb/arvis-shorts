@@ -551,12 +551,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "04/12/2026 01:49",
-   "modos": "A,B",
-   "resultado": "OK",
-   "resumen": "Supervisión sin vencidos; Make sano (almacén 49); métricas de 15 vídeos, pesos sin cambios; sin temas de Aleksei"
-  },
-  {
    "fecha": "04/12/2026 08:49",
    "modos": "A",
    "resultado": "OK",
@@ -603,6 +597,12 @@
    "modos": "A",
    "resultado": "OK",
    "resumen": "14:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); sin temas de Aleksei ni Shorts aprobados"
+  },
+  {
+   "fecha": "07/12/2026 01:49",
+   "modos": "A+B",
+   "resultado": "OK",
+   "resumen": "01:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); métricas de 15 vídeos, pesos sin cambios; sin temas de Aleksei ni Shorts aprobados"
   }
  ],
  "errores": [
@@ -666,97 +666,97 @@
  "ultimo_sh": "SH-041",
  "ultimo_numero": 16,
  "metricas": {
-  "fecha": "06/12/2026 01:48",
+  "fecha": "07/12/2026 01:48",
   "videos": {
    "SH-024": {
     "vistas": 33,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 412.3
+    "horas": 436.3
    },
    "SH-025": {
     "vistas": 215,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 390.8
+    "horas": 414.8
    },
    "SH-026": {
     "vistas": 220,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 390.8
+    "horas": 414.8
    },
    "SH-027": {
-    "vistas": 938,
+    "vistas": 942,
     "me_gusta": 8,
     "comentarios": 0,
-    "horas": 373.8
+    "horas": 397.8
    },
    "SH-028": {
-    "vistas": 521,
+    "vistas": 522,
     "me_gusta": 7,
     "comentarios": 0,
-    "horas": 368.8
+    "horas": 392.8
    },
    "SH-030": {
     "vistas": 1027,
     "me_gusta": 9,
-    "horas": 349.8,
+    "horas": 373.8,
     "comentarios": 0
    },
    "SH-031": {
     "vistas": 1005,
     "me_gusta": 13,
-    "horas": 344.8,
+    "horas": 368.8,
     "comentarios": 0
    },
    "SH-032": {
-    "vistas": 864,
+    "vistas": 865,
     "me_gusta": 13,
     "comentarios": 0,
-    "horas": 325.8
+    "horas": 349.8
    },
    "SH-033": {
-    "vistas": 450,
+    "vistas": 455,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 236.6
+    "horas": 260.6
    },
    "SH-036": {
     "vistas": 318,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 220.2
+    "horas": 244.2
    },
    "SH-035": {
     "vistas": 291,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 205.8
+    "horas": 229.8
    },
    "SH-037": {
     "vistas": 131,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 200.8
+    "horas": 224.8
    },
    "SH-038": {
-    "vistas": 72,
+    "vistas": 73,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 196.8
+    "horas": 220.8
    },
    "SH-039": {
     "vistas": 310,
     "me_gusta": 2,
     "comentarios": 0,
-    "horas": 184.4
+    "horas": 208.4
    },
    "SH-040": {
     "vistas": 1090,
     "me_gusta": 6,
     "comentarios": 0,
-    "horas": 126.9
+    "horas": 150.9
    }
   }
  },
@@ -770,22 +770,22 @@
    "conversacion": 10
   },
   "multiplicador_categoria": {
-   "ahorro": 1.2,
-   "cotidiano": 1.1
+   "ahorro": 1.25,
+   "cotidiano": 1.0
   },
   "duracion_recomendada": [
    30,
    40
   ],
-  "fecha": "02/12/2026 01:48"
+  "fecha": "07/12/2026 01:48"
  },
  "make": {
   "ultima_revision": "01/12/2026 08:48",
   "estado": "OK",
   "almacen_registros": 42,
   "nota": "scenarios_list: 8260243 y 8260190 activos, válidos, dlq 0",
-  "ultima_consulta": "06/12/2026 01:48 metricas-lh (15 vídeos)",
-  "revisado": "06/12/2026 14:48",
+  "ultima_consulta": "07/12/2026 01:48 metricas-lh (15 vídeos)",
+  "revisado": "07/12/2026 01:48",
   "8260243": "activo, válido, DLQ 0",
   "8260190": "activo, válido, DLQ 0",
   "almacen": 49
@@ -808,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "06/12/2026 14:49",
+ "actualizado": "07/12/2026 01:49",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
