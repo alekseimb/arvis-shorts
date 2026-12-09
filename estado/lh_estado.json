@@ -551,12 +551,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "06/12/2026 08:48",
-   "modos": "A",
-   "resultado": "OK",
-   "resumen": "08:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); sin temas de Aleksei ni Shorts aprobados"
-  },
-  {
    "fecha": "06/12/2026 14:49",
    "modos": "A",
    "resultado": "OK",
@@ -603,6 +597,12 @@
    "modos": "A+B",
    "resultado": "OK",
    "resumen": "01:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); métricas de 15 vídeos, cotidiano 0,98→0,97; sin temas de Aleksei ni Shorts aprobados"
+  },
+  {
+   "fecha": "09/12/2026 08:48",
+   "modos": "A",
+   "resultado": "OK",
+   "resumen": "08:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); sin temas de Aleksei ni Shorts aprobados"
   }
  ],
  "errores": [
@@ -780,12 +780,12 @@
   "fecha": "08/12/2026 01:50"
  },
  "make": {
-  "ultima_revision": "08/12/2026 01:50",
+  "ultima_revision": "09/12/2026 08:48",
   "estado": "OK",
   "almacen_registros": 49,
   "nota": "scenarios_list: 8260243 y 8260190 activos, válidos, dlq 0",
   "ultima_consulta": "08/12/2026 01:47 metricas-lh (15 vídeos)",
-  "revisado": "08/12/2026 01:50",
+  "revisado": "09/12/2026 08:48",
   "8260243": "activo, válido, DLQ 0",
   "8260190": "activo, válido, DLQ 0",
   "almacen": 49
@@ -808,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "09/12/2026 01:49",
+ "actualizado": "09/12/2026 08:48",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
