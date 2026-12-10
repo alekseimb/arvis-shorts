@@ -551,12 +551,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "07/12/2026 01:49",
-   "modos": "A+B",
-   "resultado": "OK",
-   "resumen": "01:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); métricas de 15 vídeos, pesos sin cambios; sin temas de Aleksei ni Shorts aprobados"
-  },
-  {
    "fecha": "07/12/2026 08:49",
    "modos": "A",
    "resultado": "OK",
@@ -603,6 +597,12 @@
    "modos": "A",
    "resultado": "OK",
    "resumen": "Supervisión sin cambios; sin temas de Aleksei; SH-041 privado y SH-042 en revisión siguen igual"
+  },
+  {
+   "fecha": "10/12/2026 01:49",
+   "modos": "A+B",
+   "resultado": "OK",
+   "resumen": "01:47 supervisión sin vencidos ni colgados; Make sano (almacén 49); métricas de 15 vídeos, pesos sin cambios; sin temas de Aleksei ni Shorts aprobados"
   }
  ],
  "errores": [
@@ -640,7 +640,7 @@
  "pendiente": [
   "ARVIS 5.0 (26/11): la tarea ya no elige temas. Producción solo de temas de Aleksei («ARVIS, nuevo Short» en el chat).",
   "Revisar con Aleksei quitar de la tarea los conectores que no usa (higgs, videoslash, Figma, Netlify, Notion, Gmail, Calendar, Windsor, Docs, Canva)",
-  "09/12 01:47: métricas de 15 vídeos (cotidiano 0,98→0,97; ahorro 1,25); sin temas de Aleksei en cola. SH-041 privado (subido desde el chat, sin franja); SH-042 en «4. Revisión» espera decisión de Aleksei."
+  "10/12 01:47: métricas de 15 vídeos (pesos sin cambios: ahorro 1,25; cotidiano 0,97); sin temas de Aleksei en cola. SH-041 privado (subido desde el chat, sin franja); SH-042 en «4. Revisión» espera decisión de Aleksei."
  ],
  "reglas": {
   "franjas": [
@@ -666,97 +666,97 @@
  "ultimo_sh": "SH-041",
  "ultimo_numero": 16,
  "metricas": {
-  "fecha": "09/12/2026 01:47",
+  "fecha": "10/12/2026 01:47",
   "videos": {
    "SH-024": {
     "vistas": 33,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 484.3
+    "horas": 508.3
    },
    "SH-025": {
-    "vistas": 215,
+    "vistas": 216,
     "me_gusta": 0,
     "comentarios": 0,
-    "horas": 462.8
+    "horas": 486.8
    },
    "SH-026": {
     "vistas": 220,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 462.8
+    "horas": 486.8
    },
    "SH-027": {
-    "vistas": 945,
+    "vistas": 946,
     "me_gusta": 8,
     "comentarios": 0,
-    "horas": 445.8
+    "horas": 469.8
    },
    "SH-028": {
     "vistas": 522,
     "me_gusta": 7,
     "comentarios": 0,
-    "horas": 440.8
+    "horas": 464.8
    },
    "SH-030": {
-    "vistas": 1027,
+    "vistas": 1028,
     "me_gusta": 9,
-    "horas": 421.8,
+    "horas": 445.8,
     "comentarios": 0
    },
    "SH-031": {
     "vistas": 1007,
     "me_gusta": 13,
-    "horas": 416.8,
+    "horas": 440.8,
     "comentarios": 0
    },
    "SH-032": {
     "vistas": 865,
     "me_gusta": 13,
     "comentarios": 0,
-    "horas": 397.8
+    "horas": 421.8
    },
    "SH-033": {
-    "vistas": 467,
+    "vistas": 471,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 308.6
+    "horas": 332.6
    },
    "SH-036": {
     "vistas": 318,
     "me_gusta": 4,
     "comentarios": 0,
-    "horas": 292.1
+    "horas": 316.1
    },
    "SH-035": {
     "vistas": 291,
     "me_gusta": 3,
     "comentarios": 0,
-    "horas": 277.8
+    "horas": 301.8
    },
    "SH-037": {
     "vistas": 131,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 272.8
+    "horas": 296.8
    },
    "SH-038": {
     "vistas": 73,
     "me_gusta": 1,
     "comentarios": 0,
-    "horas": 268.8
+    "horas": 292.8
    },
    "SH-039": {
     "vistas": 310,
     "me_gusta": 2,
     "comentarios": 0,
-    "horas": 256.4
+    "horas": 280.4
    },
    "SH-040": {
     "vistas": 1095,
     "me_gusta": 6,
     "comentarios": 0,
-    "horas": 198.9
+    "horas": 222.9
    }
   }
  },
@@ -780,12 +780,12 @@
   "fecha": "08/12/2026 01:50"
  },
  "make": {
-  "ultima_revision": "09/12/2026 08:48",
+  "ultima_revision": "10/12/2026 01:48",
   "estado": "OK",
   "almacen_registros": 49,
   "nota": "scenarios_list: 8260243 y 8260190 activos, válidos, dlq 0",
-  "ultima_consulta": "08/12/2026 01:47 metricas-lh (15 vídeos)",
-  "revisado": "09/12/2026 08:48",
+  "ultima_consulta": "10/12/2026 01:47 metricas-lh (15 vídeos)",
+  "revisado": "10/12/2026 01:48",
   "8260243": "activo, válido, DLQ 0",
   "8260190": "activo, válido, DLQ 0",
   "almacen": 49
@@ -808,7 +808,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "09/12/2026 14:48",
+ "actualizado": "10/12/2026 01:49",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
