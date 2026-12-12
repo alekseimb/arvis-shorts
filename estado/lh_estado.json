@@ -334,7 +334,7 @@
   },
   "SH-043": {
    "fila": 44,
-   "fase": "5. Vídeo aprobado",
+   "fase": "9. Programado",
    "linea": "vida",
    "tema": "T-008",
    "idea": "IDEA-038",
@@ -349,9 +349,14 @@
    "huella_contenido": "d6a329900919291b",
    "huella_motor": "699c2d4f9515b548",
    "preparado": "12/12/2026 09:20",
-   "aprobado": false,
+   "aprobado": true,
    "voz": "alex_grave",
-   "intentos": 1
+   "intentos": 1,
+   "aprobado_por": "Aleksei en el chat 12/12 09:02 («Subelo»)",
+   "franja": "12/12/2026 12:00",
+   "yt": "mSwT_JTnZA8",
+   "subido": "12/12/2026 09:03",
+   "privacidad": "private"
   }
  },
  "ideas": {
@@ -571,7 +576,7 @@
   },
   "IDEA-038": {
    "fila": 41,
-   "estado": "En producción",
+   "estado": "Publicada",
    "categoria": "ahorro",
    "tema": "T-008",
    "sh": "SH-043",
@@ -698,8 +703,8 @@
    35
   ]
  },
- "ultimo_sh": "SH-041",
- "ultimo_numero": 16,
+ "ultimo_sh": "SH-043",
+ "ultimo_numero": 17,
  "metricas": {
   "fecha": "12/12/2026 01:51",
   "videos": {
@@ -843,7 +848,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "12/12/2026 09:00",
+ "actualizado": "12/12/2026 09:03",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
@@ -950,7 +955,7 @@
    "sh": "SH-042"
   },
   "T-008": {
-   "estado": "Preparado",
+   "estado": "Publicada",
    "sh": "SH-043",
    "texto": "Descuentos falsos en el súper: el precio anterior de una rebaja debe ser el más bajo de los últimos 30 días; compara el precio por kilo o litro (idea y guion base de Aleksei)",
    "fecha": "12/12/2026 08:47",
