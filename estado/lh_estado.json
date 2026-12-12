@@ -328,9 +328,30 @@
    "huella_motor": "660b7d9a7874990d",
    "preparado": "02/12/2026 14:45",
    "aprobado": false,
-   "voz": "sharvard_f_animada",
+   "voz": "alex_grave",
    "intentos": 2,
-   "debilidades": "espera la decisión de Aleksei; faltan objetos 3D: fregadero de cocina, botella con embudo, contenedor de aceite; gancho y problema con la misma sartén"
+   "debilidades": "espera la decisión de Aleksei; faltan objetos 3D: fregadero de cocina, botella con embudo, contenedor de aceite; gancho y problema con la misma sartén · 12/12/2026: voz del guion cambiada a alex_grave"
+  },
+  "SH-043": {
+   "fila": 44,
+   "fase": "5. Vídeo aprobado",
+   "linea": "vida",
+   "tema": "T-008",
+   "idea": "IDEA-038",
+   "categoria": "ahorro",
+   "numero": 17,
+   "enfoque": "sorpresa",
+   "titulo": "¿Ese 50 % de descuento es real? Cómo detectar descuentos falsos",
+   "nota": 86.7,
+   "rubrica": "5.0",
+   "duracion": 27.7,
+   "sha256": "583b949009d7be2d",
+   "huella_contenido": "d6a329900919291b",
+   "huella_motor": "699c2d4f9515b548",
+   "preparado": "12/12/2026 09:20",
+   "aprobado": false,
+   "voz": "alex_grave",
+   "intentos": 1
   }
  },
  "ideas": {
@@ -546,6 +567,20 @@
     "https://www.publico.es/resultados-elecciones/generales",
     "https://www.publico.es/resultados-elecciones/generales/2023/",
     "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/051026-sanchez-convocatoria-elecciones.aspx"
+   ]
+  },
+  "IDEA-038": {
+   "fila": 41,
+   "estado": "En producción",
+   "categoria": "ahorro",
+   "tema": "T-008",
+   "sh": "SH-043",
+   "leido": "12/12/2026",
+   "fuentes": [
+    "https://www.ocu.org/consumo-familia/compras-online/noticias/sanciones-falsas-rebajas-online",
+    "https://portal-cec.consumo.gob.es/sites/default/files/documentos/FolletoRebajasEnero2019.pdf",
+    "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/blackfriday031125",
+    "https://www.ocu.org/consumo-familia/supermercados/noticias/indicacion-precios-supermercados"
    ]
   }
  },
@@ -808,7 +843,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "12/12/2026 08:52",
+ "actualizado": "12/12/2026 09:00",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
@@ -913,6 +948,10 @@
    "estado": "Espera decisión (nota 57)",
    "publicar": false,
    "sh": "SH-042"
+  },
+  "T-008": {
+   "estado": "Preparado",
+   "sh": "SH-043"
   }
  },
  "voz": "alex_grave"
