@@ -18,7 +18,7 @@ import shutil
 import sys
 import time
 
-from arvis_lifehacks.config import CREDITO_VOZ
+from arvis_lifehacks.config import CREDITO_VOZ, VOZ
 from arvis_lifehacks.publicar import a_utc, limpiar  # noqa: F401  (a_utc lo usa el publicador)
 from . import __version__, activos, guion as guion_mod, qc, retencion
 from .motor import Motor
@@ -65,6 +65,15 @@ ARREGLOS = {
 def producir(ruta, out, publicados=()):
     t_ini = time.time()
     g = json.load(open(ruta, encoding="utf-8"))
+    # Voz fija del canal (12/12/2026: «alex_grave»). Un guion nuevo copiado del anterior hereda su «voice»: si aún no
+    # tiene voz guardada, pasa a la voz fija. Los ya montados conservan la suya (voz guardada y huella de contenido).
+    cache_voz = os.path.join(os.path.dirname(os.path.abspath(ruta)), "voz")
+    if g.get("voice") != VOZ and not g.get("voz_excepcion") and not (os.path.isdir(cache_voz) and os.listdir(cache_voz)):
+        print("Voz: «%s» → «%s» (voz fija del canal)" % (g.get("voice"), VOZ), flush=True)
+        g["voice"] = VOZ
+        with open(ruta, "w", encoding="utf-8") as f:
+            json.dump(g, f, ensure_ascii=False, indent=1)
+            f.write("\n")
     val = guion_mod.validar(g, publicados)
     if not val["ok"]:
         print(json.dumps({"ok": False, "motivo": "guion", **val}, ensure_ascii=False, indent=1))

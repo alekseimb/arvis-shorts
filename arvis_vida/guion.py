@@ -46,6 +46,9 @@ TAM_PROTAGONISTA = 0.42   # ARVIS 5.0: ancho mínimo (fracción del fotograma) d
 
 def validar(g, titulos_publicados=()):
     errores, avisos = [], []
+    from arvis_lifehacks.config import VOZ
+    if g.get("voice", VOZ) != VOZ and not g.get("voz_excepcion"):
+        avisos.append("Voz: «%s» no es la voz fija del canal («%s», 12/12/2026); solo vale para guiones ya montados" % (g.get("voice"), VOZ))
     for k in ("id", "title", "description", "escenas", "sources", "hechos", "categoria"):
         if not g.get(k):
             errores.append("falta «%s»" % k)

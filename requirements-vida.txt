@@ -1,5 +1,6 @@
 # ARVIS VIDA (motor 2D de lifehacks de la vida real) · todo gratis, sin GPU
 piper-tts
+kokoro-onnx          # voz «alex_grave» desde el 12/12/2026 (MIT; modelo Kokoro-82M Apache-2.0 desde GitHub)
 scipy
 numpy
 pillow

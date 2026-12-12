@@ -364,6 +364,7 @@ def entorno(est):
     res = {"ok": True}
     try:
         import piper  # noqa: F401
+        import kokoro_onnx  # noqa: F401   (voz «alex_grave» desde el 12/12/2026; el modelo se descarga al usarlo)
         res["pip"] = "ya instalado"
     except Exception:
         log = "/tmp/arvis_pip.log"

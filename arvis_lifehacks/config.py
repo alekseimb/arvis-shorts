@@ -13,7 +13,7 @@ MARGEN_MIN = 90                                 # minutos mínimos entre el fin 
 MAX_MB_MAKE = 4.6                               # Make Free admite 5 MB por archivo
 CATEGORIA_YT = "28"                             # Ciencia y tecnología
 DURACION = (25.0, 50.0)                         # duración ideal pedida por Aleksei
-VOZ = "sharvard_f_animada"                     # decisión de Aleksei del 26/11/2026 (opción D, «más divertida»); antes sharvard_m (18/11)
+VOZ = "alex_grave"                             # decisión de Aleksei del 12/12/2026 (muestra 7, hombre y más natural; Kokoro); antes sharvard_f_animada (26/11) y sharvard_m (18/11)
 CREDITO_VOZ = {
     "sharvard_m": "Voz: modelo Piper es_ES «sharvard» (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
     "davefx_natural": "", "davefx_tuto": "", "davefx": "",
@@ -26,6 +26,10 @@ CREDITO_VOZ = {
     "sharvard_f_show": "Voz: modelo Piper es_ES «sharvard» (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
     "sharvard_cartoon": "Voz: modelo Piper es_ES «sharvard» (corpus Sharvard, Universidad de Edimburgo, CC BY 3.0).",
     "carlfm_animado": "Voz: modelo Piper es_ES «carlfm» (dominio público).",
+    "alex_grave": "Voz: Kokoro-82M (hexgrad, Apache-2.0).",
+    "alex_natural": "Voz: Kokoro-82M (hexgrad, Apache-2.0).",
+    "alex_joven": "Voz: Kokoro-82M (hexgrad, Apache-2.0).",
+    "dora_natural": "Voz: Kokoro-82M (hexgrad, Apache-2.0).",
 }
 CACHE = os.path.expanduser(os.environ.get("ARVIS_EXP_CACHE", "~/.cache/arvis_expedientes"))
 

@@ -8,7 +8,7 @@ Versión 1.0 · 02/12/2026 (idea del playbook «Faceless YouTube», aplicada por
 - El tema lo elige siempre Aleksei (ARVIS 5.0). ARVIS puede proponer temas con datos (`arvis_vida.tendencias`), pero no produce ninguno sin su «sí».
 
 ## 2. Voz y tono
-- Voz fija: `sharvard_f_animada` (chica animada). Habla **de tú**, cercana, con energía: «¡…!», alguna interjección («¡Ojo!»), frases cortas, sin tecnicismos.
+- Voz fija: `alex_grave` (chico, natural, acento de España; Kokoro, desde el 12/12/2026; antes `sharvard_f_animada`). Habla **de tú**, cercana, con energía: «¡…!», alguna interjección («¡Ojo!»), frases cortas, sin tecnicismos.
 - Siempre con la cifra de una fuente oficial o primaria dicha en voz alta («según la OCU», «el IDAE recomienda»). Nunca miedo, alarmismo ni promesas que la fuente no da («ahorrarás 200 €»).
 - Humor ligero sí; burlas, sarcasmo con el espectador o temas que dividen (política, religión) no.
 
