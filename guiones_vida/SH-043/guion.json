@@ -1,0 +1,604 @@
+{
+ "voice": "alex_grave",
+ "categoryId": "26",
+ "id": "SH-043",
+ "numero": 17,
+ "tema": "T-008",
+ "categoria": "ahorro",
+ "enfoque": "sorpresa: lo que dice la ley del precio tachado (idea y guion base de Aleksei)",
+ "gancho_tecnica": "pregunta que pone en duda una cifra que todos creen",
+ "variante": 0,
+ "musica": {
+  "semilla": 1,
+  "nivel_db": -19
+ },
+ "palabra_clave": "descuentos falsos",
+ "title": "¿Ese 50 % de descuento es real? Cómo detectar descuentos falsos",
+ "titulos_candidatos": [
+  "¿Ese 50 % de descuento es real? Cómo detectar descuentos falsos",
+  "El truco de algunas tiendas que pocos conocen",
+  "Descuentos falsos: lo que dice la ley del precio tachado",
+  "Precio anterior en una rebaja: el más bajo de los últimos 30 días",
+  "¿Te suben el precio antes de rebajarlo? Así detectas descuentos falsos",
+  "Descuentos falsos: 2 trucos para no caer en la próxima oferta",
+  "No mires solo el porcentaje: el truco del precio por kilo",
+  "¿Rebaja de verdad o descuento falso? Compruébalo así",
+  "Lo que el precio tachado no te cuenta",
+  "Ofertas trampa: cómo saber si de verdad ahorras"
+ ],
+ "description": "Cómo detectar descuentos falsos antes de comprar: algunas tiendas suben el precio unos días antes de la oferta, y el Ministerio de Consumo ya ha sancionado a webs por hacerlo. Por ley, el precio anterior de una rebaja tiene que ser el más bajo de los últimos 30 días. Apunta el precio antes de la oferta y compara el precio por kilo o por litro que marca la etiqueta.",
+ "hashtags": [
+  "#Shorts",
+  "#lifehacks",
+  "#ahorro",
+  "#trucosdecasa",
+  "#consumo"
+ ],
+ "tags": [
+  "descuentos falsos",
+  "rebajas falsas",
+  "precio anterior",
+  "precio tachado",
+  "precio por kilo",
+  "ahorrar en la compra",
+  "ofertas",
+  "black friday",
+  "derechos del consumidor",
+  "trucos de ahorro",
+  "trucos de casa",
+  "lifehacks"
+ ],
+ "comentario_fijado": "¿Alguna vez has comprado algo pensando que estaba rebajado y después descubriste que no? 👇",
+ "sources": [
+  "https://www.ocu.org/consumo-familia/compras-online/noticias/sanciones-falsas-rebajas-online",
+  "https://portal-cec.consumo.gob.es/sites/default/files/documentos/FolletoRebajasEnero2019.pdf",
+  "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/blackfriday031125",
+  "https://www.ocu.org/consumo-familia/supermercados/noticias/indicacion-precios-supermercados"
+ ],
+ "hechos": [
+  {
+   "dato": "algunas tiendas suben el precio unos días antes de la oferta",
+   "cita": "subir el precio de sus productos unos días antes del periodo de ofertas del Black Friday",
+   "url": "https://www.ocu.org/consumo-familia/compras-online/noticias/sanciones-falsas-rebajas-online",
+   "leido": "12/12/2026"
+  },
+  {
+   "dato": "el Ministerio de Consumo ha multado a webs por falsos descuentos",
+   "cita": "El Ministerio de Consumo acaba de sancionar con hasta 350.000 euros a siete webs de venta por falsos descuentos.",
+   "url": "https://www.ocu.org/consumo-familia/compras-online/noticias/sanciones-falsas-rebajas-online",
+   "leido": "12/12/2026"
+  },
+  {
+   "dato": "el precio anterior de una rebaja debe ser el más bajo de los últimos 30 días",
+   "cita": "precio anterior el menor que hubiese sido aplicado sobre productos idénticos en los treinta días precedentes",
+   "url": "https://portal-cec.consumo.gob.es/sites/default/files/documentos/FolletoRebajasEnero2019.pdf",
+   "leido": "12/12/2026"
+  },
+  {
+   "dato": "registrar el precio antes de la oferta",
+   "cita": "Registrar precios con antelación, comparar ofertas y desconfiar de los descuentos excesivos",
+   "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2025/blackfriday031125",
+   "leido": "12/12/2026"
+  },
+  {
+   "dato": "la etiqueta debe mostrar el precio por kilo o por litro",
+   "cita": "deben indicar no solo su precio de venta al público, sino también el precio equivalente en una unidad de medida estándar",
+   "url": "https://www.ocu.org/consumo-familia/supermercados/noticias/indicacion-precios-supermercados",
+   "leido": "12/12/2026"
+  }
+ ],
+ "escenas": [
+  {
+   "beat": "gancho",
+   "say": "¿Ese cincuenta por ciento de descuento es real?",
+   "fondo": "despensa",
+   "variante_fondo": 0,
+   "camara": "empuje",
+   "foco": [
+    0.5,
+    0.46
+   ],
+   "titulo": "¿DESCUENTO REAL\nO TRAMPA?",
+   "resaltar": [
+    "TRAMPA?"
+   ],
+   "titulo_en": -0.12,
+   "titulo_y": 0.125,
+   "golpes": [
+    "descuento"
+   ],
+   "elementos": [
+    {
+     "activo": "etiqueta",
+     "x": 0.5,
+     "y": 0.42,
+     "tam": 0.5,
+     "en": -0.14,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "pregunta",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "Ese",
+     "entrada": "pop",
+     "anim": "balancear"
+    },
+    {
+     "tipo": "texto",
+     "texto": "-50 %",
+     "px": 104,
+     "x": 0.46,
+     "y": 0.47,
+     "en": -0.14,
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "aviso",
+     "color": "noche",
+     "ejemplo": true
+    }
+   ],
+   "sfx": [
+    [
+     "golpe",
+     "descuento"
+    ],
+    [
+     "tic",
+     "real"
+    ]
+   ]
+  },
+  {
+   "beat": "problema",
+   "say": "¡Cuidado! Algunas tiendas suben el precio unos días antes de rebajarlo.",
+   "fondo": "estudio",
+   "variante_fondo": 0,
+   "camara": "alejar",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "PRIMERO\nLO SUBEN",
+   "resaltar": [
+    "SUBEN"
+   ],
+   "golpes": [
+    "suben"
+   ],
+   "elementos": [
+    {
+     "activo": "grafico_sube",
+     "x": 0.5,
+     "y": 0.43,
+     "tam": 0.5,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "etiqueta",
+     "x": 0.17,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "aviso",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "Cuidado",
+     "entrada": "pop",
+     "anim": "vibrar"
+    },
+    {
+     "tipo": "texto",
+     "texto": "CONSUMO YA HA MULTADO A WEBS",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "rebajarlo",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "rojo",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "error",
+     "Cuidado"
+    ],
+    [
+     "whoosh",
+     "suben"
+    ]
+   ]
+  },
+  {
+   "beat": "problema",
+   "say": "Pero por ley, el precio anterior tiene que ser el más bajo de los últimos treinta días.",
+   "fondo": "salon",
+   "variante_fondo": 1,
+   "camara": "izq",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "LO QUE DICE\nLA LEY",
+   "resaltar": [
+    "LEY"
+   ],
+   "golpes": [
+    "treinta"
+   ],
+   "elementos": [
+    {
+     "tipo": "contador",
+     "desde": 0,
+     "hasta": 30,
+     "formato": "{v} DÍAS",
+     "px": 200,
+     "x": 0.5,
+     "y": 0.34,
+     "en": "anterior",
+     "dur": 2.4,
+     "color": "aviso"
+    },
+    {
+     "tipo": "texto",
+     "texto": "PRECIO ANTERIOR = EL MÁS BAJO",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.425,
+     "en": "anterior",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    },
+    {
+     "activo": "calendario",
+     "x": 0.6,
+     "y": 0.53,
+     "tam": 0.32,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "etiqueta",
+     "x": 0.22,
+     "y": 0.55,
+     "tam": 0.14,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    }
+   ],
+   "sfx": [
+    [
+     "clic",
+     "ley"
+    ],
+    [
+     "ding",
+     "treinta"
+    ]
+   ]
+  },
+  {
+   "beat": "tutorial",
+   "paso": 1,
+   "say": "Uno: no mires solo el porcentaje. Hazle una foto al precio antes de la oferta.",
+   "fondo": "despensa",
+   "variante_fondo": 1,
+   "camara": "der",
+   "transicion": "destello",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "FOTO AL\nPRECIO",
+   "resaltar": [
+    "PRECIO"
+   ],
+   "golpes": [
+    "foto"
+   ],
+   "elementos": [
+    {
+     "activo": "Camera with flash",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.46,
+     "en": 0.0,
+     "entrada": "izq",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "etiqueta",
+     "x": 0.17,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "brillos",
+     "x": 0.5,
+     "y": 0.36,
+     "ancho": 0.25,
+     "alto": 0.08,
+     "en": "foto",
+     "densidad": 6,
+     "vida": 0.7,
+     "tam": 0.04
+    },
+    {
+     "tipo": "sello",
+     "simbolo": "check",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "foto"
+    },
+    {
+     "tipo": "texto",
+     "texto": "APUNTA EL PRECIO ANTES",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "porcentaje",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "clic",
+     "foto"
+    ],
+    [
+     "tic",
+     "oferta"
+    ]
+   ]
+  },
+  {
+   "beat": "tutorial",
+   "paso": 2,
+   "say": "Dos: compara el precio por kilo o por litro, que la etiqueta debe mostrar.",
+   "fondo": "cocina",
+   "variante_fondo": 1,
+   "camara": "bajar",
+   "transicion": "barrido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "PRECIO POR\nKILO O LITRO",
+   "resaltar": [
+    "KILO",
+    "LITRO"
+   ],
+   "golpes": [
+    "kilo"
+   ],
+   "elementos": [
+    {
+     "activo": "Balance scale",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.46,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "queso",
+     "x": 0.17,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "kilo",
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "activo": "leche",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "litro",
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "texto",
+     "texto": "€/KG · €/L EN LA ETIQUETA",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "etiqueta",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "kilo"
+    ],
+    [
+     "pop",
+     "litro"
+    ]
+   ]
+  },
+  {
+   "beat": "resultado",
+   "say": "¡Así sabes si de verdad ahorras!",
+   "fondo": "estudio",
+   "variante_fondo": 2,
+   "camara": "empuje",
+   "transicion": "zoom",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "AHORRO\nDE VERDAD",
+   "resaltar": [
+    "VERDAD"
+   ],
+   "golpes": [
+    "ahorras"
+   ],
+   "elementos": [
+    {
+     "activo": "hucha",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.5,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "sello",
+     "simbolo": "check",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": "Así"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "monedas",
+     "x": 0.5,
+     "y": 0.3,
+     "ancho": 0.3,
+     "alto": 0.08,
+     "en": "ahorras",
+     "densidad": 6,
+     "vida": 0.9,
+     "tam": 0.045
+    },
+    {
+     "tipo": "texto",
+     "texto": "SIN CAER EN LA TRAMPA",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "Así",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "lima",
+     "color": "noche"
+    }
+   ],
+   "sfx": [
+    [
+     "monedas",
+     "ahorras"
+    ],
+    [
+     "exito",
+     "verdad"
+    ]
+   ]
+  },
+  {
+   "beat": "cta",
+   "say": "Guárdalo para tu próxima compra y sígueme: un truco de casa cada día.",
+   "fondo": "despensa",
+   "variante_fondo": 2,
+   "camara": "empuje",
+   "transicion": "fundido",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "titulo": "GUÁRDALO\nY SÍGUEME",
+   "resaltar": [
+    "GUÁRDALO"
+   ],
+   "elementos": [
+    {
+     "activo": "guardar",
+     "x": 0.5,
+     "y": 0.45,
+     "tam": 0.42,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "latir"
+    },
+    {
+     "activo": "carrito",
+     "x": 0.83,
+     "y": 0.33,
+     "tam": 0.13,
+     "en": 0.0,
+     "entrada": "pop",
+     "anim": "ninguna"
+    },
+    {
+     "tipo": "texto",
+     "texto": "UN TRUCO DE CASA CADA DÍA",
+     "px": 58,
+     "x": 0.5,
+     "y": 0.585,
+     "en": "sígueme",
+     "entrada": "pop",
+     "anim": "ninguna",
+     "fondo": "pastilla",
+     "color_fondo": "cian",
+     "color": "noche"
+    },
+    {
+     "tipo": "particulas",
+     "clase": "brillos",
+     "x": 0.5,
+     "y": 0.4,
+     "ancho": 0.4,
+     "alto": 0.12,
+     "en": "truco",
+     "densidad": 6,
+     "vida": 0.8,
+     "tam": 0.04
+    }
+   ],
+   "sfx": [
+    [
+     "pop",
+     "sígueme"
+    ],
+    [
+     "ding",
+     "día"
+    ]
+   ],
+   "golpes": [
+    "día"
+   ]
+  }
+ ]
+}
