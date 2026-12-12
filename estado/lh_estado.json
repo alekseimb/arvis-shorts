@@ -951,7 +951,11 @@
   },
   "T-008": {
    "estado": "Preparado",
-   "sh": "SH-043"
+   "sh": "SH-043",
+   "texto": "Descuentos falsos en el súper: el precio anterior de una rebaja debe ser el más bajo de los últimos 30 días; compara el precio por kilo o litro (idea y guion base de Aleksei)",
+   "fecha": "12/12/2026 08:47",
+   "origen": "Aleksei",
+   "publicar": false
   }
  },
  "voz": "alex_grave"
