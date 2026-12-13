@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 from arvis_lifehacks import voz as voz_mod
-from . import activos, fondos, props, sonido, texto
+from . import activos, fondos, krea, props, sonido, texto
 
 W, H, FPS = 1080, 1920, 30
 TRANS = 0.26                 # duración de las transiciones (s)
@@ -635,8 +635,10 @@ class Motor:
         for i, (e, l) in enumerate(zip(self.escenas, self.lineas)):
             nombre = e.get("fondo", "estudio")
             k = (nombre, semilla + e.get("variante_fondo", 0))
+            if krea.existe(e.get("fondo_ia")):      # opcional: escenario pintado con Krea (si falla, krea.resolver usa el SVG)
+                k = ("ia", e["fondo_ia"])
             if k not in cache_f:
-                img = fondos.fondo(nombre, k[1])
+                img, _ = krea.resolver(e, semilla + e.get("variante_fondo", 0))
                 img = img.filter(ImageFilter.GaussianBlur(float(e.get("desenfoque", DESENFOQUE_FONDO))))
                 cache_f[k] = np.asarray(img)
             self.fondos.append(cache_f[k])

@@ -126,7 +126,7 @@ def comprobar(g, info, motor, salida, titulos_publicados=()):
             fallos.append("escena %d (%s)" % (i + 1, e["beat"]))
     add("Imágenes que corresponden a la narración (palabras clave comunes en cada escena)", not fallos, "sin relación: " + ", ".join(fallos) if fallos else "todas las escenas")
     # variedad
-    firmas = [(e.get("fondo"), e.get("variante_fondo", 0), e.get("camara", "empuje")) for e in g["escenas"]]
+    firmas = [(e.get("fondo_ia") or e.get("fondo"), e.get("variante_fondo", 0), e.get("camara", "empuje")) for e in g["escenas"]]
     repetidas = [i for i in range(1, len(firmas)) if firmas[i] == firmas[i - 1]]
     tipos_cam = len({f[2] for f in firmas})
     trans = len({e.get("transicion", "barrido") for e in g["escenas"][1:]})

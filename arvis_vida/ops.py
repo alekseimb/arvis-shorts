@@ -43,7 +43,7 @@ except Exception:  # pragma: no cover
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUTA = os.environ.get("ARVIS_ESTADO") or os.path.join(RAIZ, "estado", "lh_estado.json")
 ARBOL_MOTOR = ["arvis_vida", "arvis_lifehacks", "arvis_estudio/calidad.py", "tests/test_vida.py", "tests/test_ops.py",
-               "tests/test_sonda.py", "tests/test_v5.py", "requirements-vida.txt"]
+               "tests/test_sonda.py", "tests/test_v5.py", "tests/test_krea.py", "requirements-vida.txt"]
 FASES_OCUPAN = ("6.", "7.", "8.", "9.", "10.")
 CAT_VIDA_DESDE = 27          # SH-024…026 eran de informática: no cuentan para aprender categorías
 
@@ -388,7 +388,7 @@ def entorno(est):
     if res["ok"] and m.get("huella_probada") == h and m.get("pytest", "").startswith("OK"):
         res["pytest"] = "omitido: el motor no ha cambiado desde la prueba del %s (%s)" % (m.get("fecha"), m.get("pytest"))
     elif res["ok"]:
-        pruebas = [os.path.join(RAIZ, "tests", x) for x in ("test_vida.py", "test_ops.py", "test_sonda.py", "test_v5.py") if os.path.exists(os.path.join(RAIZ, "tests", x))]
+        pruebas = [os.path.join(RAIZ, "tests", x) for x in ("test_vida.py", "test_ops.py", "test_sonda.py", "test_v5.py", "test_krea.py") if os.path.exists(os.path.join(RAIZ, "tests", x))]
         r = subprocess.run([sys.executable, "-m", "pytest", "-q", "-x"] + pruebas, capture_output=True, text=True, cwd=RAIZ)
         ultima = (r.stdout.strip().splitlines() or ["?"])[-1]
         res["pytest"] = ("OK " if r.returncode == 0 else "FALLO ") + ultima

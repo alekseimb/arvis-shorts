@@ -11,7 +11,7 @@ import re
 import sys
 import unicodedata
 
-from . import activos, fondos, props
+from . import activos, fondos, krea, props
 
 ORDEN = ["gancho", "problema", "tutorial", "resultado", "cta"]
 DOMINIOS_FIABLES = ("support.google.com/youtube", "blog.youtube",   # fuente primaria de las reglas y métricas de YouTube
@@ -78,6 +78,11 @@ def validar(g, titulos_publicados=()):
             errores.append("escena %d sin narración" % (i + 1))
         if e.get("fondo") and e["fondo"] not in fondos.ESCENARIOS:
             errores.append("escena %d: fondo desconocido «%s»" % (i + 1, e["fondo"]))
+        if "fondo_ia" in e:   # opcional (Krea): el escenario SVG «fondo» sigue siendo el respaldo
+            if not krea.NOMBRE_OK.match(str(e["fondo_ia"] or "")):
+                errores.append("escena %d: nombre de fondo_ia no válido «%s»" % (i + 1, e["fondo_ia"]))
+            elif not krea.existe(e["fondo_ia"]):
+                avisos.append("escena %d: fondo_ia «%s» aún no está en la biblioteca (se usará «%s»)" % (i + 1, e["fondo_ia"], e.get("fondo", "estudio")))
         palabras = [_norm(w) for w in e.get("say", "").split()]
         if not e.get("elementos"):
             errores.append("escena %d sin elementos visuales" % (i + 1))

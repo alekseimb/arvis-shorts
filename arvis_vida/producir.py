@@ -20,7 +20,7 @@ import time
 
 from arvis_lifehacks.config import CREDITO_VOZ, VOZ
 from arvis_lifehacks.publicar import a_utc, limpiar  # noqa: F401  (a_utc lo usa el publicador)
-from . import __version__, activos, guion as guion_mod, qc, retencion
+from . import __version__, activos, guion as guion_mod, krea, qc, retencion
 from .motor import Motor
 
 DESCRIPCION_PIE = ("Animación 2D creada por el canal (recreación explicativa, no es una grabación real). Narración con voz sintética. "
@@ -126,7 +126,8 @@ def producir(ruta, out, publicados=()):
     rep.update({"huella_contenido": hc.hexdigest()[:16],"id": g["id"], "serie": "lifehacks", "formato": "lifehacks-vida", "numero": g.get("numero"), "categoria": g.get("categoria"),
                 "title": g["title"], "gancho_tecnica": g.get("gancho_tecnica"), "palabras": info["palabras"],
                 "pal_s": round(info["palabras"] / max(1, info["duracion"]), 2), "retencion": ret,
-                "escenas": [{"beat": e["beat"], "t0": e["_t0"], "t1": e["_t1"], "fondo": e.get("fondo"), "camara": e.get("camara", "empuje"),
+                "escenas": [{"beat": e["beat"], "t0": e["_t0"], "t1": e["_t1"], "fondo": e.get("fondo"), "fondo_ia": e.get("fondo_ia") if krea.existe(e.get("fondo_ia")) else None,
+                             "camara": e.get("camara", "empuje"),
                              "transicion": e.get("transicion", "barrido"), "say": e["say"],
                              "elementos": [el.get("activo") or el.get("tipo") for el in e.get("elementos", [])]} for e in g["escenas"]],
                 "sha256": sha, "archivo_make": os.path.basename(info["make"]), "archivo_hq": os.path.basename(info["hq"]),
