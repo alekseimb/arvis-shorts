@@ -1,0 +1,14 @@
+{
+ "nombre": "despensa_krea_01",
+ "archivo": "activos_ia/fondos/despensa_krea_01.jpg",
+ "sha256": "7bbaf191898176b1b70cf2aa83a2282c40b6dae2ce12793b3801cce1dbfd1672",
+ "origen": "Krea AI · plan gratis por OAuth",
+ "modelo": "krea/krea-2/medium",
+ "job": "14cf382a-7fb4-4636-a6af-932c60b696a2",
+ "unidades": 9.0,
+ "prompt": "a pantry with wooden shelves and jars in the background, shelf surface across the lower third. vertical 9:16 background plate for a short video, soft 3D clay render, rounded shapes, smooth matte materials, soft pastel palette, soft global illumination, gentle depth of field, tidy and cozy, eye-level view, a clear empty countertop or floor across the lower 40 percent and empty space in the center for objects, no people, no hands, no text, no letters, no logos, no brands, stylized illustration, not photorealistic",
+ "descripcion": "despensa (Krea 2 Medium, seed 4242)",
+ "estilo": "krea-fondos-1",
+ "fecha": "2026-12-13 12:40 UTC",
+ "licencia": "pendiente de confirmar en los términos de Krea antes de monetizar (README_KREA.md)"
+}

@@ -1,0 +1,24 @@
+{
+ "tope_unidades": 90,
+ "tope_imagenes": 5,
+ "trabajos": [
+  {
+   "job": "14cf382a-7fb4-4636-a6af-932c60b696a2",
+   "modelo": "krea/krea-2/medium",
+   "unidades": 9.0,
+   "nombre": "despensa_krea_01",
+   "estado": "ok",
+   "dia": "2026-12-13",
+   "hora": "12:40"
+  },
+  {
+   "job": "a3a23b5c-9129-4eb8-9886-f3955a10dafa",
+   "modelo": "krea/krea-2/medium",
+   "unidades": 9.0,
+   "nombre": "cocina_krea_01",
+   "estado": "ok",
+   "dia": "2026-12-13",
+   "hora": "12:42"
+  }
+ ]
+}

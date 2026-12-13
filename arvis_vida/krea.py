@@ -6,8 +6,8 @@ Si falta la imagen, o este módulo falla, el motor usa el escenario SVG de siemp
 Reglas (orden de Aleksei del 13/12/2026, «Integración Krea AI»):
 - Solo el plan GRATIS de Krea, conectado por OAuth (unidades diarias). Nunca token de API (se cobra de un saldo de pago),
   nunca compras, packs ni suscripciones. Si algo pide pagar: no se hace y se busca la alternativa gratis (el SVG).
-- Herramientas de Krea permitidas: list_models, get_model_schema, generate_image (SIEMPRE antes con preflight: true),
-  get_job y cancel_job. Nada de vídeo, 3D, audio, mejora de vídeo, agente, bots ni node apps.
+- Herramientas de Krea permitidas: get_balance, list_models, get_model_schema, generate_image (SIEMPRE antes con
+  preflight: true), get_job y cancel_job. Solo se gastan unidades GRATIS: las compradas no se tocan nunca. Nada de vídeo, 3D, audio, mejora de vídeo, agente, bots ni node apps.
 - Tope: TOPE_UNIDADES y TOPE_IMAGENES por día (día UTC). Cada imagen se presupuesta con preflight y se anota aquí.
 - Estilo no realista (volumen 3D suave, como los aparatos de ARVIS), sin personas, sin texto, sin marcas: no es contenido
   sintético realista, así que no cambia la declaración de Make 8260243.
@@ -16,8 +16,8 @@ Reglas (orden de Aleksei del 13/12/2026, «Integración Krea AI»):
 
 Flujo para el agente (chat o tarea programada; la parte mecánica la hace este módulo):
   1. python3 -m arvis_vida.krea plan guiones_vida/SH-0NN/guion.json   → fondos que faltan, con su prompt y el presupuesto
-  2. Krea · generate_image con preflight: true                          → coste en unidades (no crea trabajo)
-  3. python3 -m arvis_vida.krea puede <unidades>                        → ok / motivo (tope diario)
+  2. Krea · generate_image con el «input» del plan y preflight: true  → coste en unidades (no crea trabajo)
+  3. Krea · get_balance; python3 -m arvis_vida.krea puede <unidades> --libres <compute_units.free> → ok / motivo
   4. Krea · generate_image (mismo modelo y prompt) → get_job hasta terminar → descargar la imagen
   5. python3 -m arvis_vida.krea importar <nombre> <archivo> --job <id> --modelo <m> --unidades <n>
   6. python3 -m arvis_vida.krea hoja                                    → revisar la biblioteca antes de montar
@@ -39,10 +39,16 @@ BIBLIOTECA = os.environ.get("ARVIS_KREA_BIBLIOTECA") or os.path.join(RAIZ, "acti
 USO = os.path.join(RAIZ, "estado", "krea_uso.json")
 
 TOPE_UNIDADES = 90            # de las 100 diarias del plan gratis: deja margen para errores de redondeo del presupuesto
-TOPE_IMAGENES = 5             # Krea 3 en el plan gratis: unas 5 imágenes al día
-MODELO = "krea/krea-3"        # id MCP (sin el prefijo «image/» de la API REST)
-MODELOS_PERMITIDOS = ("krea/krea-3", "krea/krea-2/medium", "krea/krea-2/large", "krea/krea-1")
-HERRAMIENTAS_PERMITIDAS = ("list_models", "get_model_schema", "generate_image", "get_job", "cancel_job")
+TOPE_IMAGENES = 5             # calidad antes que cantidad
+# Costes medidos con preflight el 13/12/2026 (9:16, 1K): Krea 2 Medium 9 · Krea 2 Turbo 2 · Krea 3 ~17,8 (2K: ~35,6).
+# 1K basta: el motor desenfoca el fondo (profundidad de campo) y lo escala a 1242×2208.
+MODELO = "krea/krea-2/medium"  # id MCP (sin el prefijo «image/» de la API REST); «expressive illustrations», 9 unidades
+MODELOS_PERMITIDOS = ("krea/krea-2/medium", "krea/krea-2/medium-turbo", "krea/krea-3", "krea/krea-2/large")
+SEMILLA = 4242                # misma semilla en toda la serie: coherencia
+# Referencia de estilo: el primer fondo aprobado (despensa_krea_01, 13/12/2026). Krea la lee desde su propio servidor.
+REFERENCIA_ESTILO = {"url": "https://gen.krea.ai/images/provenance/14cf382a-7fb4-4636-a6af-932c60b696a2/0-7412543694e8.png",
+                     "strength": 0.35}
+HERRAMIENTAS_PERMITIDAS = ("get_balance", "list_models", "get_model_schema", "generate_image", "get_job", "cancel_job")
 ESTILO_VERSION = "krea-fondos-1"
 NOMBRE_OK = re.compile(r"^[a-z0-9_]{3,40}$")
 
@@ -170,9 +176,41 @@ def resolver(escena, semilla=0):
     return fondos.fondo(nombre, semilla), (nombre, semilla)
 
 
+def unir_capturas(arriba, abajo, ancho, alto, destino):
+    """Plan B si el entorno no puede descargar de gen.krea.ai: abrir la imagen en un navegador a tamaño natural (clic),
+    capturar en PNG arriba (Inicio) y abajo (Fin) y unirlas. Comprueba que el solape coincide píxel a píxel."""
+    import numpy as np
+    t = np.asarray(Image.open(arriba).convert("RGB")).astype(int)
+    b = np.asarray(Image.open(abajo).convert("RGB")).astype(int)
+    fondo_pag = t[t.shape[0] // 2, 2]
+    cols = np.where(np.abs(t[t.shape[0] // 2] - fondo_pag).sum(1) > 6)[0]
+    x0 = int(cols.min())
+    vh = t.shape[0]
+    off = alto - vh
+    if off < 0 or off > vh:
+        raise ValueError("la imagen debe caber en dos capturas (alto %d, ventana %d)" % (alto, vh))
+    dif = float(np.abs(t[off:vh, x0:x0 + ancho] - b[0:vh - off, x0:x0 + ancho]).mean())
+    if dif > 1.0:
+        raise ValueError("las capturas no encajan (diferencia %.2f): repite con la imagen a tamaño natural" % dif)
+    out = np.zeros((alto, ancho, 3), np.uint8)
+    out[:vh] = t[:, x0:x0 + ancho]
+    out[vh:] = b[vh - off:, x0:x0 + ancho]
+    Image.fromarray(out).save(destino)
+    return {"ok": True, "archivo": destino, "x0": x0, "solape_diferencia": dif}
+
+
 # ------------------------------------------------------------------ prompts
 def prompt(descripcion):
     return "%s. %s" % (descripcion.strip().rstrip("."), ESTILO)
+
+
+def entrada(descripcion, modelo=MODELO):
+    """«input» listo para Krea · generate_image (primero con preflight: true)."""
+    if modelo.startswith("krea/krea-2"):
+        return {"prompt": prompt(descripcion), "aspect_ratio": "9:16", "resolution": "1K", "seed": SEMILLA,
+                "creativity": "low", "image_style_references": [dict(REFERENCIA_ESTILO)]}
+    return {"prompt": prompt(descripcion), "negative_prompt": NEGATIVO, "aspect_ratio": "9:16", "resolution": "1K",
+            "seed": SEMILLA, "image_urls": [REFERENCIA_ESTILO["url"]]}
 
 
 def descripcion_de(escena):
@@ -211,12 +249,17 @@ def restante(dia=None):
             "imagenes": min(u["tope_imagenes"], TOPE_IMAGENES) - len(hoy), "gastadas_hoy": round(gastadas, 2)}
 
 
-def puede(unidades):
-    """¿Cabe una imagen de este coste (el de preflight) en el tope de hoy?"""
+def puede(unidades, libres=None):
+    """¿Cabe una imagen de este coste (el de preflight) en el tope de hoy? «libres» = compute_units.free de get_balance:
+    las unidades COMPRADAS nunca se gastan, así que si las gratis no llegan, no se genera."""
     try:
         unidades = float(unidades)
     except (TypeError, ValueError):
         return False, "coste desconocido: haz antes generate_image con preflight: true"
+    if libres is None:
+        return False, "falta el saldo gratis: llama a get_balance y pasa compute_units.free (--libres)"
+    if float(libres) < unidades:
+        return False, "no quedan unidades GRATIS suficientes (%.1f < %.1f): las compradas no se tocan" % (float(libres), unidades)
     r = restante()
     if unidades <= 0:
         return True, "sin coste según el presupuesto"
@@ -253,8 +296,8 @@ def plan(guion):
             listos.append(n)
         else:
             d = descripcion_de(e)
-            faltan.append({"escena": i + 1, "nombre": n, "descripcion": d, "prompt": prompt(d), "negativo": NEGATIVO,
-                           "modelo": MODELO, "relacion_aspecto": "9:16", "respaldo_svg": e.get("fondo", "estudio")})
+            faltan.append({"escena": i + 1, "nombre": n, "descripcion": d, "respaldo_svg": e.get("fondo", "estudio"),
+                           "modelo": MODELO, "input": entrada(d)})
     r = restante()
     return {"guion": g.get("id"), "listos": listos, "faltan": faltan, "presupuesto_hoy": r,
             "se_pueden_generar_hoy": max(0, min(len(faltan), r["imagenes"])),
@@ -283,7 +326,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="arvis_vida.krea", description="Fondos de Krea para ARVIS VIDA (opcional, solo plan gratis)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("plan").add_argument("guion")
-    sub.add_parser("puede").add_argument("unidades")
+    pu = sub.add_parser("puede")
+    pu.add_argument("unidades")
+    pu.add_argument("--libres", type=float, help="compute_units.free de get_balance (obligatorio)")
     sub.add_parser("restante")
     r = sub.add_parser("registrar")
     r.add_argument("json", help='{"job": "…", "modelo": "…", "unidades": 18, "nombre": "…", "estado": "ok|fallido|cancelado"}')
@@ -297,13 +342,19 @@ def main(argv=None):
     i.add_argument("--descripcion")
     p = sub.add_parser("prompt")
     p.add_argument("descripcion")
+    u = sub.add_parser("unir")
+    for x in ("arriba", "abajo"):
+        u.add_argument(x)
+    u.add_argument("ancho", type=int)
+    u.add_argument("alto", type=int)
+    u.add_argument("destino")
     sub.add_parser("biblioteca")
     sub.add_parser("hoja")
     a = ap.parse_args(argv)
     if a.cmd == "plan":
         out = plan(a.guion)
     elif a.cmd == "puede":
-        ok, motivo = puede(a.unidades)
+        ok, motivo = puede(a.unidades, a.libres)
         out = {"ok": ok, "motivo": motivo}
     elif a.cmd == "restante":
         out = restante()
@@ -312,7 +363,9 @@ def main(argv=None):
     elif a.cmd == "importar":
         out = importar(a.nombre, a.archivo, a.job, a.modelo, a.unidades, a.prompt, a.descripcion)
     elif a.cmd == "prompt":
-        out = {"prompt": prompt(a.descripcion), "negativo": NEGATIVO, "modelo": MODELO}
+        out = {"modelo": MODELO, "input": entrada(a.descripcion)}
+    elif a.cmd == "unir":
+        out = unir_capturas(a.arriba, a.abajo, a.ancho, a.alto, a.destino)
     elif a.cmd == "biblioteca":
         out = biblioteca()
     else:

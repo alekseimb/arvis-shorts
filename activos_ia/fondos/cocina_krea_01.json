@@ -1,0 +1,14 @@
+{
+ "nombre": "cocina_krea_01",
+ "archivo": "activos_ia/fondos/cocina_krea_01.jpg",
+ "sha256": "3c2e80a4efa30be2e369e6770382048d8e1dc798b1e203d282f18f9ed361fffc",
+ "origen": "Krea AI · plan gratis por OAuth",
+ "modelo": "krea/krea-2/medium",
+ "job": "a3a23b5c-9129-4eb8-9886-f3955a10dafa",
+ "unidades": 9.0,
+ "prompt": "a small cozy kitchen, cabinets and a window with daylight in the background, countertop across the lower third. vertical 9:16 background plate for a short video, soft 3D clay render, rounded shapes, smooth matte materials, soft pastel palette, soft global illumination, gentle depth of field, tidy and cozy, eye-level view, a clear empty countertop or floor across the lower 40 percent and empty space in the center for objects, no people, no hands, no text, no letters, no logos, no brands, stylized illustration, not photorealistic",
+ "descripcion": "cocina (Krea 2 Medium, seed 4242, referencia de estilo despensa_krea_01 0,35)",
+ "estilo": "krea-fondos-1",
+ "fecha": "2026-12-13 12:42 UTC",
+ "licencia": "pendiente de confirmar en los términos de Krea antes de monetizar (README_KREA.md)"
+}

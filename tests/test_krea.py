@@ -72,13 +72,15 @@ def test_nombres_modelos_y_tamanos_no_validos(aislado):
 
 
 def test_tope_diario_de_unidades_e_imagenes():
-    assert krea.puede(None)[0] is False                      # sin presupuesto (preflight) no se genera
+    assert krea.puede(None, 100)[0] is False                 # sin presupuesto (preflight) no se genera
+    assert krea.puede(9)[0] is False                         # sin saldo gratis consultado no se genera
+    assert krea.puede(9, 5)[0] is False                      # las unidades compradas no se tocan
     for i in range(4):
         krea.registrar({"job": "j%d" % i, "modelo": krea.MODELO, "unidades": 18, "nombre": "f%d" % i, "estado": "ok"})
-    assert krea.puede(18)[0] is True                         # 72 + 18 = 90
-    assert krea.puede(19)[0] is False
+    assert krea.puede(18, 100)[0] is True                    # 72 + 18 = 90
+    assert krea.puede(19, 100)[0] is False
     krea.registrar({"job": "j4", "modelo": krea.MODELO, "unidades": 18, "nombre": "f4", "estado": "ok"})
-    ok, motivo = krea.puede(1)
+    ok, motivo = krea.puede(1, 100)
     assert not ok and "imágenes" in motivo
 
 
@@ -101,7 +103,9 @@ def test_plan_lista_lo_que_falta_con_estilo_fijo(aislado):
     assert p["listos"] == ["cocina_krea_01"]
     assert [f["nombre"] for f in p["faltan"]] == ["lavadero_krea_01"]
     f = p["faltan"][0]
-    assert krea.ESTILO in f["prompt"] and f["respaldo_svg"] == g["escenas"][0]["fondo"] and f["relacion_aspecto"] == "9:16"
+    assert krea.ESTILO in f["input"]["prompt"] and f["respaldo_svg"] == g["escenas"][0]["fondo"]
+    assert f["input"]["aspect_ratio"] == "9:16" and f["input"]["seed"] == krea.SEMILLA
+    assert f["input"]["image_style_references"][0]["url"] == krea.REFERENCIA_ESTILO["url"]
 
 
 def test_validador_del_guion(aislado):
