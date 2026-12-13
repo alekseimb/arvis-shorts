@@ -591,12 +591,6 @@
  },
  "ejecuciones": [
   {
-   "fecha": "10/12/2026 08:52",
-   "modos": "A",
-   "resultado": "OK",
-   "resumen": "08:47 supervisión sin vencidos ni colgados; sin temas de Aleksei ni Shorts aprobados; SH-041 privado y SH-042 en revisión siguen igual"
-  },
-  {
    "fecha": "10/12/2026 14:52",
    "modos": "A",
    "resultado": "OK",
@@ -643,6 +637,12 @@
    "modos": "A,B",
    "resultado": "OK",
    "resumen": "01:47 supervisión sin vencidos; Make OK (almacén 50); métricas 16 vídeos (SH-043 1067 vistas en 14 h); pesos cotidiano 0,91 y 25–30 s; sin temas de Aleksei"
+  },
+  {
+   "fecha": "13/12/2026 08:52",
+   "modos": "A",
+   "resultado": "OK",
+   "resumen": "08:47 supervisión sin vencidos ni colgados; sin temas de Aleksei ni Shorts aprobados"
   }
  ],
  "errores": [
@@ -854,7 +854,7 @@
   },
   "nota": "si una etiqueta no está en su fila, se buscan las filas otra vez y se corrige aquí"
  },
- "actualizado": "13/12/2026 01:53",
+ "actualizado": "13/12/2026 08:52",
  "titulos_publicados": [
   "Un rayo, 5 veces más caliente que la superficie del Sol ⚡",
   "¿Cuántas Tierras caben dentro del Sol? ☀️ La cifra es ridícula",
